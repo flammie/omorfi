@@ -358,7 +358,7 @@ AS_IF([test x$WITH_HFST_RS = xyes],
        AC_SUBST([HF2F], ["$HFST_RS fst2fst"])
        AC_SUBST([HPR], ["$HFST_RS project"])
        AC_SUBST([HRUNR], ["$HFST_RS lookup"])
-       AC_SUBST([HREGEX], ["$HFST_RS regex2fst"])
+       AC_SUBST([HREGEX], ["$HFST_RS regexp2fst"])
        AC_SUBST([HSUB], ["$HFST_RS substitute"])
        AC_SUBST([HMIN], ["$HFST_RS minimise"])
        AC_SUBST([HCOMP], ["$HFST_RS compose"])
