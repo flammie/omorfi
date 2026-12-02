@@ -68,23 +68,37 @@ def main():
             lexeme = {}
             lexeme["lemma"], lexeme["homonym"] = lexkey.split("\t")
             analyses = analyser.lookup(lexeme["lemma"]) if analyser else []
+            hyps = 0
             if not analyses:
                 print(f"Warning: No analyses found for lexeme '{lexeme}'.")
             for i, analysis in enumerate(analyses):
-                if "BOUNDARY" in analysis:
-                    print(f"{i} Lexeme: {lexeme}, Analysis: {analysis}")
+                if "BOUNDARY" in analysis[0]:
+                    hyps += 1
+                    word_ids = re.findall(r"\[WORD_ID=([^\]]+)\]",
+                                          analysis[0])
+                    boundstring = "|".join(word_ids)
+                    print(f"{i} Lemma: {lexeme["lemma"]}, "
+                          f"Analysis: {boundstring}")
                 else:
-                    print(f"{i} Lexeme: {lexeme}, Analysis: {analysis} (no boundary found)")
+                    print(f"{i} Lemma: {lexeme["lemma"]}, "
+                          "(no boundary found)")
+            if hyps == 0:
+                print("Found no boundary hypotheses and skipping")
+                continue
             solution = input("Enter the boundaries for this lexeme "
                              f"{range(len(analyses))}: ")
             if solution.isdigit() and int(solution) in range(len(analyses)):
                 boundaryanals = analyses[int(solution)][0]
-                print(boundaryanals)
                 word_ids = re.findall(r"\[WORD_ID=([^\]]+)\]", boundaryanals)
                 boundstring = "|".join(word_ids)
                 lexeme["boundaries"] = boundstring
                 print(f"Adding {boundstring} for {lexeme["lemma"]} "
                       f"{lexeme["homonym"]}")
+            elif solution.strip() == "":
+                continue
+            elif solution == "q":
+                print("skipping res anad writing")
+                break
             else:
                 print(f"Invalid input {solution}, skipping this lexeme.")
                 continue
@@ -94,6 +108,8 @@ def main():
                                                             "boundaries"],
                                    delimiter="\t")
         tsvwriter.writeheader()
+        for boundary in sorted(boundaries):
+            tsvwriter.writerow(boundary)
 
 
 if __name__ == "__main__":
