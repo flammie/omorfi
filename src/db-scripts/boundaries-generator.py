@@ -9,8 +9,8 @@ import pyhfst
 
 def main():
     """Main function to generate boundaries for a given dataset."""
-    parser = argparse.ArgumentParser(
-            description="Generate boundaries for a given dataset.")
+    parser = argparse.ArgumentParser(description="Generate boundaries"
+                                     "for a given dataset.")
     parser.add_argument("--lexemes", "-l", type=str, required=True,
                         help="Path to the input dataset file.")
     parser.add_argument("--boundary", "-b", type=str, required=True,
@@ -59,12 +59,15 @@ def main():
             lexeme["homonym"] = tsv_parts["homonym"]
             lexeme["boundaries"] = tsv_parts["boundaries"]
             boundaries.append(lexeme)
+    j = 0
     for lexkey in lexemes:
+        j += 1
         if lexkey in boundkeys:
             if args.verbose:
                 print(f"Lexeme '{lexkey}' already has boundaries, skipping...")
             continue
         else:
+            print(f"completion: {j}/{len(lexemes)}")
             lexeme = {}
             lexeme["lemma"], lexeme["homonym"] = lexkey.split("\t")
             analyses = analyser.lookup(lexeme["lemma"]) if analyser else []
@@ -90,7 +93,10 @@ def main():
             if solution.isdigit() and int(solution) in range(len(analyses)):
                 boundaryanals = analyses[int(solution)][0]
                 word_ids = re.findall(r"\[WORD_ID=([^\]]+)\]", boundaryanals)
-                boundstring = "|".join(word_ids)
+                if "PROPN" in lexeme["homonym"]:
+                    boundstring = "-".join(word_ids)
+                else:
+                    boundstring = "{WB}".join(word_ids)
                 lexeme["boundaries"] = boundstring
                 print(f"Adding {boundstring} for {lexeme["lemma"]} "
                       f"{lexeme["homonym"]}")
@@ -108,7 +114,7 @@ def main():
                                                             "boundaries"],
                                    delimiter="\t")
         tsvwriter.writeheader()
-        for boundary in sorted(boundaries):
+        for boundary in boundaries:
             tsvwriter.writerow(boundary)
 
 
