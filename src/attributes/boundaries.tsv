@@ -3,6 +3,7 @@ lemma	homonym	boundaries
 3D-elokuva	NOUN	3D-elo{WB}kuva
 3D-lasit	NOUN	3D-lasit
 3D-skanneri	NOUN	3D-skanneri
+3D-teknologia	NOUN	3D-teknologia
 A-molli	NOUN	A-molli
 A-oikeudet	NOUN	A-oikeudet
 ABC-ase	NOUN	ABC-ase
@@ -37,6 +38,7 @@ Aila-Sisko	PROPN	Aila-Sisko
 Ailakkavaara	PROPN	Ailakka{WB}vaara
 Aili-Maria	PROPN	Aili-Maria
 Aina-Ilona	PROPN	Aina-Ilona
+Aino-Ilona	PROPN	Aino-Ilona
 Aino-Kaarina	PROPN	Aino-Kaarina
 Aino-Katri	PROPN	Aino-Katri
 Aino-Liisa	PROPN	Aino-Liisa
@@ -102,6 +104,7 @@ Ala-Juonikka	PROPN	Ala-Juonikka
 Ala-Jupi	PROPN	Ala-Jupi
 Ala-Jupuli	PROPN	Ala-Jupuli
 Ala-Juusela	PROPN	Ala-Juusela
+Ala-Järvistenlampi	PROPN	Ala-Järvistenlampi
 Ala-Kaartola	PROPN	Ala-Kaartola
 Ala-Kaasila	PROPN	Ala-Kaasila
 Ala-Kaatlampi	PROPN	Ala-Kaatlampi
@@ -224,6 +227,7 @@ Ala-Pesola	PROPN	Ala-Pesola
 Ala-Pettäjä	PROPN	Ala-Pettäjä
 Ala-Petäinen	PROPN	Ala-Petäinen
 Ala-Peura	PROPN	Ala-Peura
+Ala-Pietola	PROPN	Ala-Pietola
 Ala-Pihlaja	PROPN	Ala-Pihlaja
 Ala-Pirttimäki	PROPN	Ala-Pirttimäki
 Ala-Pohjakoski	PROPN	Ala-Pohjakoski
@@ -240,6 +244,7 @@ Ala-Rauhio	PROPN	Ala-Rauhio
 Ala-Rautalahti	PROPN	Ala-Rautalahti
 Ala-Rautalampi	PROPN	Ala-Rautalampi
 Ala-Riekkovaara	PROPN	Ala-Riekkovaara
+Ala-Riihilampi	PROPN	Ala-Riihilampi
 Ala-Ritari	PROPN	Ala-Ritari
 Ala-Roiha	PROPN	Ala-Roiha
 Ala-Roininen	PROPN	Ala-Roininen
@@ -319,6 +324,7 @@ Alasentie	PROPN	Alasen{WB}tie
 Alatie	PROPN	Ala{WB}tie
 Aldi-joki	PROPN	Aldi-joki
 Ali-Ahonen	PROPN	Ali-Ahonen
+Ali-Haara	PROPN	Ali-Haara
 Ali-Haarajoki	PROPN	Ali-Haarajoki
 Ali-Haarala	PROPN	Ali-Haarala
 Ali-Halla	PROPN	Ali{WB}Halla
@@ -338,11 +344,15 @@ Ali-Keränen	PROPN	Ali-Keränen
 Ali-Kirjala	PROPN	Ali-Kirjala
 Ali-Komola	PROPN	Ali-Komola
 Ali-Korpilo	PROPN	Ali-Korpilo
+Ali-Koskela	PROPN	Ali-Koskela
 Ali-Krouvi	PROPN	Ali-Krouvi
 Ali-Kujanpää	PROPN	Ali-Kujanpää
+Ali-Kuoksa	PROPN	Ali-Kuoksa
 Ali-Kuusijärvi	PROPN	Ali-Kuusijärvi
+Ali-Kyynärä	PROPN	Ali-Kyynärä
 Ali-Kölli	PROPN	Ali-Kölli
 Ali-Matoniemi	PROPN	Ali-Matoniemi
+Ali-Melkas	PROPN	Ali-Melkas
 Ali-Myllylä	PROPN	Ali-Myllylä
 Ali-Mäkilä	PROPN	Ali-Mäkilä
 Ali-Noukkala	PROPN	Ali-Noukkala
@@ -386,6 +396,7 @@ Anna-Carin	PROPN	Anna-Carin
 Anna-Carolina	PROPN	Anna-Carolina
 Anna-Emilia	PROPN	Anna-Emilia
 Anna-Greta	PROPN	Anna-Greta
+Anna-Helena	PROPN	Anna-Helena
 Anna-Kaija	PROPN	Anna-Kaija
 Anna-Kaisu	PROPN	Anna-Kaisu
 Anna-Katariina	PROPN	Anna-Katariina
@@ -463,6 +474,7 @@ Aukeenpää	PROPN	Aukeen{WB}pää
 Aukia-Jolkka	PROPN	Aukia-Jolkka
 Auma-aho	PROPN	Auma-aho
 Aunesluoma	PROPN	Aunes{WB}luoma
+Aura-Keskinen	PROPN	Aura-Keskinen
 Autio-Aho	PROPN	Autio-Aho
 Autio-Sarasmo	PROPN	Autio-Sarasmo
 Autio-Tuuli	PROPN	Autio-Tuuli
@@ -526,6 +538,7 @@ EMU-puskuri	NOUN	EMU-puskuri
 EU-kansanäänestystulos	NOUN	EU-kansam{WB}äänestys{WB}tulos
 EU-kumppanuussopimus	NOUN	EU-kumppanuus{WB}sopimus
 EU-maa	NOUN	EU-maa
+EY-ministerineuvosto	NOUN	EY-ministeri{WB}neuvosto
 Eerikinpoika	PROPN	Eerikin{WB}poika
 Eero-Matti	PROPN	Eero-Matti
 Eero-Petteri	PROPN	Eero-Petteri
@@ -561,6 +574,7 @@ Ella-Stiina	PROPN	Ella-Stiina
 Elle-Maarit	PROPN	Elle-Maarit
 Elle-Sofia	PROPN	Elle-Sofia
 Elli-Ilona	PROPN	Elli-Ilona
+Elli-Kaisa	PROPN	Elli-Kaisa
 Elli-Lotta	PROPN	Elli-Lotta
 Elli-Sofia	PROPN	Elli-Sofia
 Els-Beth	PROPN	Els-Beth
@@ -648,6 +662,7 @@ Fennoskandia	PROPN	Fenno{XB}skandia
 Filippiläiskirje	PROPN	Filippiläi{WB}kirje
 Finnair	PROPN	Finn{WB}air
 Firefox	PROPN	Fire{WB}fox
+Flada-Rönnskär	PROPN	Flada-Rönnskär
 Flash-animaatio	NOUN	Flash-animaatio
 Frankenstein	PROPN	Franken{WB}stein
 Frans-Eemil	PROPN	Frans-Eemil
@@ -713,6 +728,7 @@ Halenneenkiventie	PROPN	Halenneen{WB}kiven{WB}tie
 Halivaara	PROPN	Hali{WB}vaara
 Halkisalontie	PROPN	Halki{WB}salon{WB}tie
 Halkovesi	PROPN	Halko{WB}vesi
+Halla-ahonkytömaa	PROPN	Halla-ahonkytömaa
 Halla-ahonsalo	PROPN	Halla-ahon{WB}salo
 Halla-ahonsuo	PROPN	Halla-ahonsuo
 Hallberg-Rautalin	PROPN	Hallberg-Rautalin
@@ -782,6 +798,7 @@ Heidi-Kaarina	PROPN	Heidi-Kaarina
 Heidi-Kristiina	PROPN	Heidi-Kristiina
 Heidi-Maija	PROPN	Heidi-Maija
 Heikinlaakso	PROPN	Heikin{WB}laakso
+Heikki-Tapio	PROPN	Heikki-Tapio
 Heikki-äijä	PROPN	Heikki-äijä
 Heiman-Lindh	PROPN	Heiman-Lindh
 Hein-Erkkilä	PROPN	Hein-Erkkilä
@@ -847,6 +864,7 @@ Hiroshima	PROPN	Hiro{WB}shima
 Hirsi-Laitavaara	PROPN	Hirsi-Laitavaara
 Hirsitie	PROPN	Hirsi{WB}tie
 Hirvensalmi	PROPN	Hirven{WB}salmi
+Hirvi-Juurakkomaa	PROPN	Hirvi-Juurakkomaa
 Hoikka-Paukuttaja	PROPN	Hoikka-Paukuttaja
 Hoikka-ala	PROPN	Hoikka-ala
 Hoikka-aro	PROPN	Hoikka-aro
@@ -893,6 +911,7 @@ Hästbacka	PROPN	Häst{WB}backa
 Häyrynlahti	PROPN	Häyryn{WB}lahti
 Häyskynvaara	PROPN	Häyskyn{WB}vaara
 Häätie	PROPN	Hää{WB}tie
+IP-puheluohjelmisto	NOUN	IP-puhelu{WB}ohjelmisto
 Ida-Jemina	PROPN	Ida-Jemina
 Ida-Maaria	PROPN	Ida-Maaria
 Ida-Mari	PROPN	Ida-Mari
@@ -936,6 +955,7 @@ Iso-Annala	PROPN	Iso-Annala
 Iso-Arola	PROPN	Iso-Arola
 Iso-Greggilä	PROPN	Iso-Greggilä
 Iso-Hahtola	PROPN	Iso-Hahtola
+Iso-Halkola	PROPN	Iso--Halkola
 Iso-Harakka	PROPN	Iso--Harakka
 Iso-Harinen	PROPN	Iso-Harinen
 Iso-Hatti	PROPN	Iso-Hatti
@@ -997,6 +1017,8 @@ Iso-Korppinen	PROPN	Iso-Korppinen
 Iso-Kottila	PROPN	Iso--Kottila
 Iso-Koura	PROPN	Iso-Koura
 Iso-Kovero	PROPN	Iso-Kovero
+Iso-Kraaseli	PROPN	Iso-Kraaseli
+Iso-Kuittinen	PROPN	Iso-Kuittinen
 Iso-Kulkkila	PROPN	Iso-Kulkkila
 Iso-Kummala	PROPN	Iso-Kummala
 Iso-Kumpunen	PROPN	Iso-Kumpunen
@@ -1004,6 +1026,7 @@ Iso-Kuovanen	PROPN	Iso-Kuovanen
 Iso-Kuukas	PROPN	Iso-Kuukas
 Iso-Kuusela	PROPN	Iso-Kuusela
 Iso-Käkkyrä	PROPN	Iso-Käkkyrä
+Iso-Kärkäs	PROPN	Iso-Kärkäs
 Iso-Kärry	PROPN	Iso--Kärry
 Iso-Lampo	PROPN	Iso-Lampo
 Iso-Lampsi	PROPN	Iso--Lampsi
@@ -1029,6 +1052,7 @@ Iso-Markkola	PROPN	Iso-Markkola
 Iso-Martti	PROPN	Iso-Martti
 Iso-Matero	PROPN	Iso--Matero
 Iso-Maukku	PROPN	Iso-Maukku
+Iso-Montola	PROPN	Iso--Montola
 Iso-Munakka	PROPN	Iso--Munakka
 Iso-Mustikka	PROPN	Iso-Mustikka
 Iso-Mustonen	PROPN	Iso-Mustonen
@@ -1075,6 +1099,7 @@ Iso-Saarinen	PROPN	Iso-Saarinen
 Iso-Saarvo	PROPN	Iso-Saarvo
 Iso-Sahi	PROPN	Iso-Sahi
 Iso-Sarrio	PROPN	Iso--Sarrio
+Iso-Sarvuli	PROPN	Iso-Sarvuli
 Iso-Saunala	PROPN	Iso-Saunala
 Iso-Savikko	PROPN	Iso--Savikko
 Iso-Sippo	PROPN	Iso-Sippo
@@ -1089,6 +1114,8 @@ Iso-Tenni	PROPN	Iso-Tenni
 Iso-Teppo	PROPN	Iso-Teppo
 Iso-Terva	PROPN	Iso-Terva
 Iso-Tervo	PROPN	Iso-Tervo
+Iso-Tiira	PROPN	Iso-Tiira
+Iso-Tiirikka	PROPN	Iso-Tiirikka
 Iso-Tikkala	PROPN	Iso-Tikkala
 Iso-Timonen	PROPN	Iso-Timonen
 Iso-Toulat	PROPN	Iso--Toula
@@ -1104,6 +1131,7 @@ Iso-Vauhkonen	PROPN	Iso-Vauhkonen
 Iso-Vehanen	PROPN	Iso-Vehanen
 Iso-Vihtari	PROPN	Iso-Vihtari
 Iso-Vihtilä	PROPN	Iso-Vihtilä
+Iso-Viima	PROPN	Iso-Viima
 Iso-Villilä	PROPN	Iso-Villilä
 Iso-Visuri	PROPN	Iso-Visuri
 Iso-Vuotunki	PROPN	Iso-Vuotunki
@@ -1167,10 +1195,12 @@ JavaScript	PROPN	Java{WB}Script
 Jeanne-Marie	PROPN	Jeanne-Marie
 Jenna-Emilia	PROPN	Jenna-Emilia
 Jenna-Maija	PROPN	Jenna-Maija
+Jenni-Julia	PROPN	Jenni-Julia
 Jenni-Stiina	PROPN	Jenni-Stiina
 Jenny-Juulia	PROPN	Jenny-Juulia
 Jenny-Marie	PROPN	Jenny-Marie
 Jere-Pekka	PROPN	Jere-Pekka
+Jere-Santeri	PROPN	Jere-Santeri
 Jesse-Julius	PROPN	Jesse-Julius
 Jetta-Talo	PROPN	Jetta-Talo
 Joel-Juhani	PROPN	Joel-Juhani
@@ -1179,6 +1209,7 @@ Joensuu	PROPN	Joen{WB}suu
 Joensuunjoki	PROPN	Joensuun{WB}joki
 Joensuunjärvi	PROPN	Joensuun{WB}järvi
 Joensuunlampi	PROPN	Joensuu-lampi
+Joensuunmäki	PROPN	Joensuun{WB}mäki
 Joensuunniitut	PROPN	Joensuun{WB}niitut
 Joensuunperä	PROPN	Joensuun{WB}perä
 John-Anders	PROPN	John-Anders
@@ -1228,6 +1259,7 @@ Juokslahti	PROPN	Juoks{WB}lahti
 Juolasvesi	PROPN	Juolas{WB}vesi
 Juostenpaskatuntie	PROPN	Juosten{WB}paskatun{WB}tie
 Jurttivaara	PROPN	Jurtti{WB}vaara
+Jussa-Pekka	PROPN	Jussa-Pekka
 Jussi-Heikki	PROPN	Jussi-Heikki
 Jussi-Matti	PROPN	Jussi-Matti
 Jussi-Ville	PROPN	Jussi-Ville
@@ -1276,6 +1308,7 @@ Kaija-Maria	PROPN	Kaija-Maria
 Kaija-aho	PROPN	Kaija-aho
 Kaijantie	PROPN	Kaijan{WB}tie
 Kairoontie	PROPN	Kairoon{WB}tie
+Kaisa-Leena	PROPN	Kaisa-Leena
 Kaisa-Lotta	PROPN	Kaisa-Lotta
 Kaisa-Mari	PROPN	Kaisa-Mari
 Kaisa-Riikka	PROPN	Kaisa-Riikka
@@ -1449,9 +1482,11 @@ Keski-Kalliojärvi	PROPN	Keski-Kalliojärvi
 Keski-Karhu	PROPN	Keski-Karhu
 Keski-Kataja	PROPN	Keski-Kataja
 Keski-Kiikka	PROPN	Keski-Kiikka
+Keski-Kitka	PROPN	Keski-Kitka
 Keski-Koli	PROPN	Keski-Koli
 Keski-Korpivaara	PROPN	Keski-Korpivaara
 Keski-Kotavaara	PROPN	Keski-Kotavaara
+Keski-Kulju	PROPN	Keski-Kulju
 Keski-Laru	PROPN	Keski-Laru
 Keski-Levälä	PROPN	Keski-Levälä
 Keski-Lotila	PROPN	Keski-Lotila
@@ -1462,6 +1497,7 @@ Keski-Mainua	PROPN	Keski-Mainua
 Keski-Marttila	PROPN	Keski-Marttila
 Keski-Marttunen	PROPN	Keski-Marttunen
 Keski-Muilu	PROPN	Keski-Muilu
+Keski-Mylläri	PROPN	Keski-Mylläri
 Keski-Oinas	PROPN	Keski-Oinas
 Keski-Ollikkala	PROPN	Keski-Ollikkala
 Keski-Onni	PROPN	Keski-Onni
@@ -1536,6 +1572,7 @@ Klingsporintie	PROPN	Klingsporin{WB}tie
 Knuutinpoika	PROPN	Knuutin{WB}poika
 Kohdintie	PROPN	Kohdin{WB}tie
 Kohmanvesi	PROPN	Kohman{WB}vesi
+Koho-Kaito	PROPN	Koho-Kaito
 Kohtatie	PROPN	Kohta{WB}tie
 Koijärvi-liike	PROPN	Koijärvi-liike
 Koikero-oja	PROPN	Koikero-oja
@@ -1766,6 +1803,7 @@ Lammasviidantie	PROPN	Lammasviidan{WB}tie
 Lammintie	PROPN	Lammin{WB}tie
 Lamposaari	PROPN	Lampo{WB}saari
 Lampén-Iso-Keisari	PROPN	Lampén-Iso--Keisari
+Lana-aapa	PROPN	Lana-aapa
 Landgren	PROPN	Land{WB}gren
 Lankatie	PROPN	Lanka{WB}tie
 Lankkutie	PROPN	Lankku{WB}tie
@@ -1805,6 +1843,7 @@ Latva-Penämö	PROPN	Latva-Penämö
 Latva-Pirilä	PROPN	Latva-Pirilä
 Latva-Salo	PROPN	Latva-Salo
 Latva-Soini	PROPN	Latva-Soini
+Latva-Välkkilä	PROPN	Latva-Välkkilä
 Latva-autto	PROPN	Latva-autto
 Laukaa-Konnevesi	PROPN	Laukaa-Konne{WB}vesi
 Laukanvesi	PROPN	Laukan{WB}vesi
@@ -1830,6 +1869,7 @@ Lehti-Mattila	PROPN	Lehti-Mattila
 Lehtimäki	PROPN	Lehti{WB}mäki
 Lehto-Hujanen	PROPN	Lehto-Hujanen
 Lehto-Onkisaari	PROPN	Lehto-Onkisaari
+Lehto-Paloluoto	PROPN	Lehto-Paloluoto
 Lehtovaara	PROPN	Lehto{WB}vaara
 Leif-Göran	PROPN	Leif-Göran
 Leif-Johan	PROPN	Leif-Johan
@@ -2169,6 +2209,7 @@ Mira-Maaria	PROPN	Mira-Maaria
 Mirja-Leena	PROPN	Mirja-Leena
 Mirja-Maija	PROPN	Mirja-Maija
 Mirkka-Maaria	PROPN	Mirkka-Maaria
+Mirva-Liisa	PROPN	Mirva-Liisa
 Misi-Raaka	PROPN	Misi-Raaka
 Mississippi-vesi	NOUN	Mississippi-vesi
 Mohamed-Amiin	PROPN	Mohamed-Amiin
@@ -2220,6 +2261,7 @@ Mäkeläntie	PROPN	Mäkelän{WB}tie
 Mäki-Antti	PROPN	Mäki-Antti
 Mäki-Eskola	PROPN	Mäki-Eskola
 Mäki-Haavisto	PROPN	Mäki-Haavisto
+Mäki-Hakala	PROPN	Mäki-Hakala
 Mäki-Hannu	PROPN	Mäki-Hannu
 Mäki-Hantula	PROPN	Mäki-Hantula
 Mäki-Heistola	PROPN	Mäki-Heistola
@@ -2314,6 +2356,7 @@ Naimosuo	PROPN	Naimo{WB}suo
 Naistenlahti	PROPN	Naisten{WB}lahti
 Naistenvesi	PROPN	Naisten{WB}vesi
 Nanna-Maria	PROPN	Nanna-Maria
+Nanna-Sofia	PROPN	Nanna-Sofia
 Narakkalantie	PROPN	Narakkalan{WB}tie
 Natulansaari	PROPN	Natulan{WB}saari
 Naula-Meronen	PROPN	Naula-Meronen
@@ -2334,6 +2377,7 @@ Nevainmaa	PROPN	Nevain{WB}maa
 Nevainsivu	PROPN	Nevain{WB}sivu
 Nevakaarto	PROPN	Neva-kaarto
 Nevakari	PROPN	Neva-kari
+Nevakorpi	PROPN	Neva-korpi
 Nevalahdensaari	PROPN	Neva{WB}lahden{WB}saari
 Nevalaisensuo	PROPN	Nevalaisen{WB}suo
 Nevalaistenharju	PROPN	Nevalaisten{WB}harju
@@ -2349,6 +2393,7 @@ Nevanperä	PROPN	Neva-perä
 Nevanperänharju	PROPN	Nevan{WB}perän{WB}harju
 Nevanperänsuo	PROPN	Nevan{WB}perän{WB}suo
 Nevansaaret	PROPN	Nevan{WB}saari
+Nevantaustanniemi	PROPN	Nevan{WB}tausta{WB}niemi
 Nevaoja	PROPN	Neva{WB}oja
 Nevapohja	PROPN	Neva{WB}pohja
 Nevaranta	PROPN	Neva{WB}ranta
@@ -2482,6 +2527,7 @@ Outi-Sisko	PROPN	Outi-Sisko
 Outokumpu	PROPN	Outo{WB}kumpu
 Outovesi	PROPN	Outo{WB}vesi
 P-metyylitioamfetamiini	NOUN	P-metyylitio{WB}amfetamiini
+PDF-tiedosto	NOUN	PDF-tiedosto
 PK-yrittäjä	NOUN	PK-yrittäjä
 PPO-Yhtiöt	PROPN	PPO-Yhtiö
 PR-kampanja	NOUN	PR-kampanja
@@ -2553,8 +2599,10 @@ Pasi-Jukka	PROPN	Pasi-Jukka
 Pasi-Markus	PROPN	Pasi-Markus
 Pasi-Pekka	PROPN	Pasi-Pekka
 Pasko-Jussi	PROPN	Pasko-Jussi
+Pasko-Ristinen	PROPN	Pasko-Ristinen
 Pasko-Rytky	PROPN	Pasko-Rytky
 Pasko-ojannotko	PROPN	Pasko-ojan{WB}notko
+Pata-Koisti	PROPN	Pata-Koisti
 Patama-aho	PROPN	Patama-aho
 Patatjaselkä	PROPN	Patatja{WB}selkä
 Patavesi	PROPN	Pata{WB}vesi
@@ -2565,6 +2613,7 @@ Paul-Mikael	PROPN	Paul-Mikael
 Paula-Kaisa	PROPN	Paula-Kaisa
 Paula-Riitta	PROPN	Paula-Riitta
 Paulaharjuntie	PROPN	Paulaharjun{WB}tie
+Pauli-Pekka	PROPN	Pauli-Pekka
 Paussunvuori	PROPN	Paussun{WB}vuori
 Pautujärvi	PROPN	Pautu{WB}järvi
 Peepre-Bordessa	PROPN	Peepre-Bordessa
@@ -2596,6 +2645,7 @@ Pelto-Pihko	PROPN	Pelto-Pihko
 Pelto-Pyysmäki	PROPN	Pelto-Pyysmäki
 Pelto-Rassi	PROPN	Pelto-Rassi
 Pelto-Rautiala	PROPN	Pelto-Rautiala
+Pelto-Seppälä	PROPN	Pelto-Seppälä
 Pelto-Suloisela	PROPN	Pelto-Suloisela
 Pelto-Tapaila	PROPN	Pelto-Tapaila
 Pelto-Tapio	PROPN	Pelto-Tapio
@@ -2679,6 +2729,7 @@ Pihtsusjärvi	PROPN	Pihtsus{WB}järvi
 Piia-Riitta	PROPN	Piia-Riitta
 Piika-aho	PROPN	Piika-aho
 Piimätie	PROPN	Piimä{WB}tie
+Piippu-Seikansuo	PROPN	Piippu-Seikansuo
 Piirrontie	PROPN	Piirron{WB}tie
 Piitoinselkä	PROPN	Piitoin{WB}selkä
 Pikatie	PROPN	Pika{WB}tie
@@ -2719,6 +2770,7 @@ Pohjois-Emo	PROPN	Pohjois-Emo
 Pohjois-Haatala	PROPN	Pohjois-Haatala
 Pohjois-Hilokangas	PROPN	Pohjois-Hilokangas
 Pohjois-Ii	PROPN	Pohjois-Ii
+Pohjois-Immola	PROPN	Pohjoinen-Immola
 Pohjois-Kirjala	PROPN	Pohjois{WB}Kirjala
 Pohjois-Koivisto	PROPN	Pohjois-Koivisto
 Pohjois-Konnevesi	PROPN	Pohjois-Konne{WB}vesi
@@ -2752,6 +2804,7 @@ Praasniekkatie	PROPN	Praasniekka{WB}tie
 Prepulantie	PROPN	Prepulan{WB}tie
 Pudasjärvi	PROPN	Pudas{WB}järvi
 Puikko-oja	PROPN	Puikko-oja
+Pulkki-Råback	PROPN	Pulkki-Råback
 Pulkonkoski	PROPN	Pulkon{WB}koski
 Pullo-oja	PROPN	Pullo-oja
 Pulmankijärvi	PROPN	Pulmanki{WB}järvi
@@ -2773,6 +2826,7 @@ Puujoki	PROPN	Puu{WB}joki
 Puujänkkä	PROPN	Puu{WB}jänkkä
 Puukarinaho	PROPN	Puu-karinaho
 Puukarinniemi	PROPN	Puu{WB}kari{WB}niemi
+Puukellonmäki	PROPN	Puu{WB}kellon{WB}mäki
 Puukko-oja	PROPN	Puukko-oja
 Puulahti	PROPN	Puu{WB}lahti
 Puulehdonsuo	PROPN	Puu{WB}lehdon{WB}suo
@@ -2884,6 +2938,7 @@ Ranta-Moijanen	PROPN	Ranta-Moijanen
 Ranta-Mäkelä	PROPN	Ranta-Mäkelä
 Ranta-Nuuttila	PROPN	Ranta-Nuuttila
 Ranta-Närhilä	PROPN	Ranta-Närhilä
+Ranta-Perttu	PROPN	Ranta-Perttu
 Ranta-Purala	PROPN	Ranta-Purala
 Ranta-Puro	PROPN	Ranta-Puro
 Ranta-Raaka	PROPN	Ranta-Raaka
@@ -2945,6 +3000,7 @@ Riistavesi	PROPN	Riista{WB}vesi
 Riita-Kaulio	PROPN	Riita-Kaulio
 Riita-ahde	PROPN	Riita-ahde
 Riita-ahonnotko	PROPN	Riita-ahonnotko
+Riita-ahonselänne	PROPN	Riita-ahonselänne
 Riitta-Helena	PROPN	Riitta-Helena
 Riitta-Ilona	PROPN	Riitta-Ilona
 Riitta-Marja	PROPN	Riitta-Marja
@@ -2999,6 +3055,7 @@ Roine-Perkiö	PROPN	Roine-Perkiö
 Rokka-aho	PROPN	Rokka-aho
 Rommintie	PROPN	Rommin{WB}tie
 Ronkka-aho	PROPN	Ronkka-aho
+Roos-Hasselblatt	PROPN	Roos-Hasselblatt
 Roosa-Maaria	PROPN	Roosa-Maaria
 Roosa-Maija	PROPN	Roosa-Maija
 Roppatie	PROPN	Roppa{WB}tie
@@ -3059,6 +3116,7 @@ Saari-Kortesmaa	PROPN	Saari-Kortesmaa
 Saari-Kuitunen	PROPN	Saari-Kuitunen
 Saari-Möykky	PROPN	Saari-Möykky
 Saari-Raappana	PROPN	Saari-Raappana
+Saari-Valama	PROPN	Saari-Valama
 Saari-Valkama	PROPN	Saari-Valkama
 Saari-Virtanen	PROPN	Saari-Virtanen
 Saarijärvi	PROPN	Saari{WB}järvi
@@ -3114,6 +3172,7 @@ Sandelin-Benkö	PROPN	Sandelin-Benkö
 Sandström	PROPN	Sand{XB}ström
 Sanna-Katriina	PROPN	Sanna-Katriina
 Sanna-Maaria	PROPN	Sanna-Maaria
+Sanna-Maarit	PROPN	Sanna-Maarit
 Sanna-Maija	PROPN	Sanna-Maija
 Sanna-Reetta	PROPN	Sanna-Reetta
 Sanna-Sisko	PROPN	Sanna-Sisko
@@ -3144,10 +3203,12 @@ Satu-Marjaana	PROPN	Satu-Marjaana
 Satu-Pia	PROPN	Satu-Pia
 Satu-Sofia	PROPN	Satu-Sofia
 Saudi-Arabia	PROPN	Saudi-Arabia
+Saukko-Laurila	PROPN	Saukko-Laurila
 Saukko-Tupapää	PROPN	Saukko-Tupapää
 Saukko-ojanpää	PROPN	Saukko-ojan{WB}pää
 Sauko-oja	PROPN	Sauko-oja
 Sauna-Linskeri	PROPN	Sauna-Linskeri
+Sauna-Tikka	PROPN	Sauna-Tikka
 Sauna-ahonkorpi	PROPN	Sauna-ahonkorpi
 Sauna-aro	PROPN	Sauna-aro
 Savi-aho	PROPN	Savi-aho
@@ -3404,6 +3465,7 @@ Taka-Inkilä	PROPN	Taka-Inkilä
 Taka-Jurppa	PROPN	Taka-Jurppa
 Taka-Karpatia	PROPN	Taka-Karpatia
 Taka-Katajakari	PROPN	Taka-Katajakari
+Taka-Keljo	PROPN	Taka-Keljo
 Taka-Klemelä	PROPN	Taka-Klemelä
 Taka-Kokki	PROPN	Taka-Kokki
 Taka-Koskela	PROPN	Taka-Koskela
@@ -3483,6 +3545,7 @@ Tiernaissaari	PROPN	Tiernais{WB}saari
 Tigerstedt	PROPN	Tiger{XB}stedt
 Tiia-Elina	PROPN	Tiia-Elina
 Tiia-Maarit	PROPN	Tiia-Maarit
+Tiia-Maija	PROPN	Tiia-Maija
 Tiia-Mariia	PROPN	Tiia-Mariia
 Tiia-Marika	PROPN	Tiia-Marika
 Tiia-Riina	PROPN	Tiia-Riina
@@ -3503,6 +3566,7 @@ Timo-Petteri	PROPN	Timo-Petteri
 Timo-Taneli	PROPN	Timo-Taneli
 Timo-Tuomas	PROPN	Timo-Tuomas
 Timo-Veikko	PROPN	Timo-Veikko
+Tina-Marie	PROPN	Tina-Marie
 Tirra-aho	PROPN	Tirra-aho
 Titta-Tuulia	PROPN	Titta-Tuulia
 Tohmajoki	PROPN	Tohma{WB}joki
@@ -3584,6 +3648,7 @@ Ulla-Britta	PROPN	Ulla-Britta
 Ulla-Christina	PROPN	Ulla-Christina
 Ulla-Kaarina	PROPN	Ulla-Kaarina
 Ulla-Maaria	PROPN	Ulla-Maaria
+Ulla-Mari	PROPN	Ulla-Mari
 Ulla-Marjatta	PROPN	Ulla-Marjatta
 Ulla-Pia	PROPN	Ulla-Pia
 Ulla-Riikka	PROPN	Ulla-Riikka
@@ -3625,7 +3690,9 @@ Uusi-Huiskola	PROPN	Uusi--Huisko
 Uusi-Huovari	PROPN	Uusi-Huovari
 Uusi-Hälli	PROPN	Uusi-Hälli
 Uusi-Illikainen	PROPN	Uusi{WB}Illikainen
+Uusi-Juhe	PROPN	Uusi-Juhe
 Uusi-Junnanen	PROPN	Uusi-Junnanen
+Uusi-Junnila	PROPN	Uusi-Junnila
 Uusi-Juoperi	PROPN	Uusi-Juoperi
 Uusi-Juusa	PROPN	Uusi-Juusa
 Uusi-Kaija	PROPN	Uusi-Kaija
@@ -3641,6 +3708,7 @@ Uusi-Knuuttila	PROPN	Uusi-Knuuttila
 Uusi-Kotila	PROPN	Uusi-Kotila
 Uusi-Kovero	PROPN	Uusi--Kovero
 Uusi-Kulku	PROPN	Uusi-Kulku
+Uusi-Käkelä	PROPN	Uusi-Käkelä
 Uusi-Könttäri	PROPN	Uusi-Könttäri
 Uusi-Körkkö	PROPN	Uusi-Körkkö
 Uusi-Lahti	PROPN	Uusi-Lahti
@@ -3659,6 +3727,7 @@ Uusi-Nikula	PROPN	Uusi-Nikula
 Uusi-Ojala	PROPN	Uusi-Ojala
 Uusi-Pakkala	PROPN	Uusi-Pakkala
 Uusi-Pakola	PROPN	Uusi-{WB}Pakola
+Uusi-Parkkola	PROPN	Uusi-Parkkola
 Uusi-Pekkala	PROPN	Uusi-Pekkala
 Uusi-Peurala	PROPN	Uusi--Peurala
 Uusi-Pikko	PROPN	Uusi-Pikko
@@ -3702,6 +3771,7 @@ Uusikylä	PROPN	Uusi{WB}kylä
 Uusipaavalniemi	PROPN	Uusi{WB}paaval{WB}niemi
 Uusitalo	PROPN	Uusi{WB}talo
 Uusitie	PROPN	Uusi{WB}tie
+Uutis-Litmala	PROPN	Uutis-Litmala
 Uutjärvi	PROPN	Uut{WB}järvi
 V-ase	NOUN	V-ase
 V-laakso	NOUN	V-laakso
@@ -3712,12 +3782,14 @@ VR-konserni	PROPN	VR-konserni
 Vaaherjoki	PROPN	Vaaher{WB}joki
 Vaajakoski	PROPN	Vaaja{WB}koski
 Vaapurinsuo	PROPN	Vaapurin{WB}suo
+Vaara-Palo	PROPN	Vaara-Palo
 Vaara-Salminen	PROPN	Vaara-Salminen
 Vaasantie	PROPN	Vaasan{WB}tie
 Vaaskivi	PROPN	Vaas{WB}kivi
 Vahjärvi	PROPN	Vah{WB}järvi
 Vainio-Akkola	PROPN	Vainio-Akkola
 Vainio-Heikola	PROPN	Vainio-Heikola
+Vainio-Hemmilä	PROPN	Vainio-Hemmilä
 Vainio-Kairus	PROPN	Vainio-Kairus
 Vainio-Mattila	PROPN	Vainio-Mattila
 Vainio-Pekka	PROPN	Vainio-Pekka
@@ -3769,6 +3841,7 @@ Vanha-Oinola	PROPN	Vanha-Oinola
 Vanha-Paasto	PROPN	Vanha-Paasto
 Vanha-Papunen	PROPN	Vanha-Papunen
 Vanha-Perttu	PROPN	Vanha-Perttu
+Vanha-Pokka	PROPN	Vanha-Pokka
 Vanha-Prosi	PROPN	Vanha-Prosi
 Vanha-Rauva	PROPN	Vanha-Rauva
 Vanha-Ravattila	PROPN	Vanha-Ravattila
@@ -3827,6 +3900,7 @@ Vehmasselkä	PROPN	Vehma{WB}selkä
 Vehmersalmi	PROPN	Vehmer{WB}salmi
 Velhonvesi	PROPN	Velhon{WB}vesi
 Velhovesi	PROPN	Velho{WB}vesi
+Veli-Antti	PROPN	Veli-Antti
 Veli-Eemeli	PROPN	Veli-Eemeli
 Veli-Heikki	PROPN	Veli-Heikki
 Veli-Jaakko	PROPN	Veli-Jaakko
@@ -3923,6 +3997,7 @@ Vuonislahti	PROPN	Vuonis{WB}lahti
 Vuontisjärvi	PROPN	Vuontis{WB}järvi
 Vuopaja-aapa	PROPN	Vuopaja-aapa
 Vuori-Saukoluoto	PROPN	Vuori-Saukoluoto
+Vuorsamo-oja	PROPN	Vuorsamo-oja
 Vuortanajärvi	PROPN	Vuortana{WB}järvi
 Vuotavesi	PROPN	Vuota{WB}vesi
 Vuoti-Piittinen	PROPN	Vuoti-Piittinen
@@ -3945,6 +4020,7 @@ Vähä-Husula	PROPN	Vähä-Husula
 Vähä-Hyysti	PROPN	Vähä-Hyysti
 Vähä-Ilves	PROPN	Vähä-Ilves
 Vähä-Jakama	PROPN	Vähä-Jakama
+Vähä-Joumo	PROPN	Vähä-Joumo
 Vähä-Joumu	PROPN	Vähä-Joumu
 Vähä-Junttari	PROPN	Vähä-Junttari
 Vähä-Jussila	PROPN	Vähä-Jussila
@@ -4022,6 +4098,7 @@ Vähä-Vehanen	PROPN	Vähä-Vehanen
 Vähä-Villilä	PROPN	Vähä-Villilä
 Vähä-Viluksela	PROPN	Vähä-Viluksela
 Vähä-Vohla	PROPN	Vähä-Vohla
+Vähä-Vuohi	PROPN	Vähä-Vuohi
 Vähä-Väihi	PROPN	Vähä-Väihi
 Vähä-Väkkärä	PROPN	Vähä-Väkkärä
 Vähäkylä	PROPN	Vähä{WB}kylä
@@ -4121,6 +4198,7 @@ Yli-Kittilä	PROPN	Yli-Kittilä
 Yli-Kitunen	PROPN	Yli-Kitunen
 Yli-Klemelä	PROPN	Yli-Klemelä
 Yli-Koivisto	PROPN	Yli-Koivisto
+Yli-Koivula	PROPN	Yli-Koivula
 Yli-Kokkare	PROPN	Yli-Kokkare
 Yli-Kontteli	PROPN	Yli-Kontteli
 Yli-Konttila	PROPN	Yli-Konttila
@@ -4142,6 +4220,8 @@ Yli-Lankila	PROPN	Yli-Lankila
 Yli-Lauri	PROPN	Yli-Lauri
 Yli-Lento	PROPN	Yli-Lento
 Yli-Limpsiänneva	PROPN	Yli-Limpsiänneva
+Yli-Lintusuo	PROPN	Yli-Lintusuo
+Yli-Livo	PROPN	Yli-Livo
 Yli-Lompsinoja	PROPN	Yli-Lompsinoja
 Yli-Länttä	PROPN	Yli-Länttä
 Yli-Malmi	PROPN	Yli-Malmi
@@ -4222,6 +4302,7 @@ Yli-Uuro	PROPN	Yli-Uuro
 Yli-Vaarala	PROPN	Yli-Vaarala
 Yli-Vakkuri	PROPN	Yli-Vakkuri
 Yli-Venetmäki	PROPN	Yli-Venetmäki
+Yli-Vesala	PROPN	Yli-Vesala
 Yli-Viidanoja	PROPN	Yli-Viidanoja
 Yli-Viita	PROPN	Yli-Viita
 Yli-Vikiö	PROPN	Yli-Vikiö
@@ -5078,6 +5159,7 @@ akkutoiminen	ADJ	akku{WB}toiminen
 aknetyyppinen	ADJ	akne{WB}tyyppinen
 akrobaattinumero	NOUN	akrobaatti{WB}numero
 akrobaattitemppu	NOUN	akrobaatti{WB}temppu
+akrobatiavoimistelu	NOUN	akrobatia{WB}voimistelu
 akrogeeninen	ADJ	akro{XB}geeninen
 akrokarppisammal	NOUN	akro{WB}karppi{WB}sammal
 akromaatti	NOUN	a{WB}kromaatti
@@ -5105,6 +5187,7 @@ akseliväli	NOUN	akseli{WB}väli
 aksenttimerkki	NOUN	aksentti{WB}merkki
 aksessiosopimus	NOUN	aksessio{WB}sopimus
 aksonikeko	NOUN	aksoni{WB}keko
+aksonikimppu	NOUN	aksoni{WB}kimppu
 aktiivihiili	NOUN	aktiivi{WB}hiili
 aktiivihiilisuodatin	NOUN	aktiivi{WB}hiili{WB}suodatin
 aktiivijousitus	NOUN	aktiivi{WB}jousitus
@@ -5181,6 +5264,7 @@ alakohtainen	ADJ	ala{WB}kohtainen
 alakolmiomatriisi	NOUN	ala{WB}kolmio{WB}matriisi
 alakomitea	NOUN	ala{WB}komitea
 alakonjunktio	NOUN	ala{WB}konjunktio
+alakonserni	NOUN	ala{WB}konserni
 alakoukku	NOUN	ala{WB}koukku
 alakoulu	NOUN	ala{WB}koulu
 alakoululainen	NOUN	ala{WB}koululainen
@@ -5207,6 +5291,7 @@ alaleuka	NOUN	ala{WB}leuka
 alaleukainen	ADJ	ala{WB}leukainen
 alaleukaluu	NOUN	ala{WB}leuka{WB}luu
 alaliesma	NOUN	ala{WB}liesma
+alaliikki	NOUN	ala{WB}liikki
 alaliittymä	NOUN	ala{WB}liittymä
 alaluokka	NOUN	ala{WB}luokka
 alaluokkainen	ADJ	ala{WB}luokkainen
@@ -5640,6 +5725,7 @@ alkuperäiskieli	NOUN	alkuperäis{WB}kieli
 alkuperäislaji	NOUN	alkuperäis{WB}laji
 alkuperäismalli	NOUN	alkuperäis{WB}malli
 alkuperäispakkaus	NOUN	alku{WB}peräis{WB}pakkaus
+alkuperäissarja	NOUN	alku{WB}peräis{WB}sarja
 alkuperäisteksti	NOUN	alku{WB}peräis{WB}teksti
 alkuperäisteos	NOUN	alku{WB}peräis{WB}teos
 alkuperäisyys	NOUN	alku{WB}peräisyys
@@ -5788,6 +5874,7 @@ alppikasvisto	NOUN	alppi{WB}kasvisto
 alppikatkero	NOUN	alppi{WB}katkero
 alppikiipeilijä	NOUN	alppi{WB}kiipeilijä
 alppikiipeily	NOUN	alppi{WB}kiipeily
+alppikuusama	NOUN	alppi{WB}kuusama
 alppilaakso	NOUN	alppi{WB}laakso
 alppilaji	NOUN	alppi{WB}laji
 alppimaa	NOUN	alppi{WB}maa
@@ -5885,6 +5972,8 @@ aluevaltuusto	NOUN	alue{WB}valtuusto
 aluevalvoja	NOUN	alue{WB}valvoja
 aluevesi	NOUN	alue{WB}vesi
 aluevesiraja	NOUN	alue{WB}vesi{WB}raja
+aluevesistö	NOUN	alue{WB}vesistö
+alueviranomainen	NOUN	alue{WB}viran{WB}omainen
 alueyhteistyö	NOUN	alue{WB}yhteis{WB}työ
 alullepanija	NOUN	alulle{WB}panija
 alullepano	NOUN	alulle{WB}pano
@@ -5967,6 +6056,7 @@ amerikanhaukkanen	NOUN	amerikan{WB}haukkanen
 amerikanheisi	NOUN	amerikan{WB}heisi
 amerikanhiiri	NOUN	amerikan{WB}hiiri
 amerikanhiirihaukka	NOUN	amerikan{WB}hiiri{WB}haukka
+amerikanintiaani	NOUN	amerikan{WB}intiaani
 amerikanisokoskelo	NOUN	amerikan{WB}iso{WB}koskelo
 amerikanjalava	NOUN	amerikan{WB}jalava
 amerikanjääkuikka	NOUN	amerikan{WB}jää{WB}kuikka
@@ -6034,6 +6124,7 @@ aminotransferaasi	NOUN	amino{WB}transferaasi
 amiraalinarvo	NOUN	amiraalin{WB}arvo
 amiraalinvirka	NOUN	amiraalin{WB}virka
 amiraaliperhonen	NOUN	amiraali{WB}perhonen
+amispop	NOUN	amis{WB}pop
 amisulpridi	NOUN	amisul{WB}pridi
 amitriptyliini	NOUN	ami{WB}triptyliini
 amk-insinööri	NOUN	amk-insinööri
@@ -6146,6 +6237,7 @@ ammattiurheilija	NOUN	ammatti{WB}urheilija
 ammattiurheilu	NOUN	ammatti{WB}urheilu
 ammattiveli	NOUN	ammatti{WB}veli
 ammattiyhdistys	NOUN	ammatti{WB}yhdistys
+ammattiyhdistyslehti	NOUN	ammatti{WB}yhdistys{WB}lehti
 ammattiyhdistysliike	NOUN	ammatti{WB}yhdistys{WB}liike
 ammattiyhdistystoiminta	NOUN	ammatti{WB}yhdistys{WB}toiminta
 ammattiylpeys	NOUN	ammatti{WB}ylpeys
@@ -6211,6 +6303,7 @@ ampumisvälikohtaus	NOUN	ampumis{WB}väli{WB}kohtaus
 amyloidirappeuma	NOUN	amyloidi{WB}rappeuma
 amyylialkoholi	NOUN	amyyli{WB}alkoholi
 amyylitrikloorisilaani	NOUN	amyyli{WB}tri{WB}kloori{WB}silaani
+anaalifissuura	NOUN	anaali{WB}fissuura
 anaalikanava	NOUN	anaali{WB}kanava
 anaaliseksi	NOUN	anaali{WB}seksi
 anaalitappi	NOUN	anaali{WB}tappi
@@ -6250,6 +6343,7 @@ ancylussavi	NOUN	ancylus{WB}savi
 andienhyyppä	NOUN	andien{WB}hyyppä
 andienkoati	NOUN	andien{WB}koati
 andienkondori	NOUN	andien{WB}kondori
+andienpikkuelenia	NOUN	andien{WB}pikku{WB}elenia
 andienpökkelökehrääjä	NOUN	andien{WB}pökkelö{WB}kehrääjä
 androgeenihormoni	NOUN	androgeeni{WB}hormoni
 androgeneesi	NOUN	andro{XB}geneesi
@@ -6279,6 +6373,7 @@ angiotensinogeeni	NOUN	angio{WB}tensinogeeni
 anglokatolisuus	NOUN	anglo{WB}katolisuus
 anglonormannilainen	ADJ	anglo{WB}normannilainen
 anglosaksi	NOUN	anglo{WB}saksi
+anglosaksilainen	ADJ	anglo{WB}saksilainen
 angorakani	NOUN	angora{WB}kani
 angorakaniini	NOUN	angora{WB}kaniini
 angorakissa	NOUN	angora{WB}kissa
@@ -6343,6 +6438,7 @@ ankkurisilmäke	NOUN	ankkuri{WB}silmäke
 ankkurisolmu	NOUN	ankkuri{WB}solmu
 ankkurivalo	NOUN	ankkuri{WB}valo
 ankkurivinssi	NOUN	ankkuri{WB}vinssi
+ankkurivirta	NOUN	ankkuri{WB}virta
 ankkurointipaikka	NOUN	ankkurointi{WB}paikka
 anksiolyytti	NOUN	anksio{WB}lyytti
 annansilmä	NOUN	annan{WB}silmä
@@ -7047,6 +7143,7 @@ asematyyppi	NOUN	asema{WB}tyyppi
 asemestari	NOUN	ase{WB}mestari
 asemetalli	NOUN	ase{WB}metalli
 asemosana	NOUN	asemo{WB}sana
+asenneilmasto	NOUN	asenne{WB}ilmasto
 asennekasvatus	NOUN	asenne{WB}kasvatus
 asennemittaus	NOUN	asenne{WB}mittaus
 asennoitumistapa	NOUN	asennoitumis{WB}tapa
@@ -7338,6 +7435,7 @@ asunto-oikeus	NOUN	asunto-oikeus
 asunto-olot	NOUN	asunto-olot
 asunto-osake	NOUN	asunto-osake
 asunto-osakeyhtiö	NOUN	asunto-osake{WB}yhtiö
+asunto-osakeyhtiölaki	NOUN	asunto{WB}osake{WB}yhtiö{WB}laki
 asuntoalue	NOUN	asunto{WB}alue
 asuntoauto	NOUN	asunto{WB}auto
 asuntoetu	NOUN	asunto{WB}etu
@@ -7508,6 +7606,7 @@ auringonpalvoja	NOUN	auringon{WB}palvoja
 auringonpalvonta	NOUN	auringon{WB}palvonta
 auringonpilkku	NOUN	auringon{WB}pilkku
 auringonpimennys	NOUN	auringon{WB}pimennys
+auringonpisto	NOUN	auringon{WB}pisto
 auringonpistos	NOUN	auringon{WB}pistos
 auringonpolttama	NOUN	auringon{WB}polttama
 auringonpurkaus	NOUN	auringon{WB}purkaus
@@ -8182,6 +8281,7 @@ betonirakennus	NOUN	betoni{WB}rakennus
 betoniraudoittaja	NOUN	betoni{WB}raudoittaja
 betonirengas	NOUN	betoni{WB}rengas
 betoniseos	NOUN	betoni{WB}seos
+betonisäiliö	NOUN	betoni{WB}säiliö
 betoniteräs	NOUN	betoni{WB}teräs
 betonitiili	NOUN	betoni{WB}tiili
 betonitärytin	NOUN	betoni{WB}tärytin
@@ -9384,6 +9484,7 @@ elinryhmä	NOUN	elin{WB}ryhmä
 elinsiirto	NOUN	elin{WB}siirto
 elinsiirtokirurgia	NOUN	elin{WB}siirto{WB}kirurgia
 elinsiirtokortti	NOUN	elinsiirto{WB}kortti
+elinsiirtotoiminta	NOUN	elin{WB}siirto{WB}toiminta
 elintarvike	NOUN	elin{WB}tarvike
 elintarvikeala	NOUN	elin{WB}tarvike{WB}ala
 elintarvikehuolto	NOUN	elin{WB}tarvike{WB}huolto
@@ -9969,6 +10070,7 @@ ennätyssato	NOUN	ennätys{WB}sato
 ennätystasovertailu	NOUN	ennätys{WB}taso{WB}vertailu
 ennätystulos	NOUN	ennätys{WB}tulos
 enokulta	NOUN	eno{WB}kulta
+enonkoskelainen	ADJ	enon{WB}koskelainen
 enonkoskelainen	NOUN	enon{WB}koskelainen
 enopuoli	NOUN	eno{WB}puoli
 ensi-ilta	NOUN	ensi-ilta
@@ -10288,6 +10390,7 @@ epäselvästi	ADV	epä{WB}selvästi
 epäsensitiivinen	ADJ	epä{WB}sensitiivinen
 epäsensitiivisyys	NOUN	epä{WB}sensitiivisyys
 epäsiisteys	NOUN	epä{WB}siisteys
+epäsiisti	ADJ	epä{WB}siisti
 epäsiisti	NOUN	epä{WB}siisti
 epäsiististi	ADV	epä{WB}siististi
 epäsikiö	NOUN	epä{WB}sikiö
@@ -10496,6 +10599,7 @@ erikoisasema	NOUN	erikois{WB}asema
 erikoisauto	NOUN	erikois{WB}auto
 erikoisedustaja	NOUN	erikois{WB}edustaja
 erikoiseläinlääkäri	NOUN	erikois{WB}eläin{WB}lääkäri
+erikoisfunktio	NOUN	erikois{WB}funktio
 erikoishammaslääkäri	NOUN	erikois{WB}hammas{WB}lääkäri
 erikoishammasteknikko	NOUN	erikois{WB}hammasteknikko
 erikoishoikka	ADJ	erikois-{WB}hoikka
@@ -10630,6 +10734,7 @@ eritasoliittymä	NOUN	eri{WB}taso{WB}liittymä
 eritasonojapuut	NOUN	eri{WB}taso{WB}noja{WB}puut
 eritasoristeys	NOUN	eri{WB}taso{WB}risteys
 erittelykyky	NOUN	erittely{WB}kyky
+erityisajoneuvo	NOUN	erityis{WB}ajo{WB}neuvo
 erityisasema	NOUN	erityis{WB}asema
 erityisbaptisti	NOUN	erityis{WB}baptisti
 erityishuolto	NOUN	erityis{WB}huolto
@@ -10949,6 +11054,7 @@ essitalopraami	NOUN	essitalo{WB}praami
 essumekko	NOUN	essu{WB}mekko
 esteaita	NOUN	este{WB}aita
 esteellisyysväite	NOUN	esteellisyys{WB}väite
+estefunktio	NOUN	este{WB}funktio
 estehyppy	NOUN	este{WB}hyppy
 estejuoksija	NOUN	este{WB}juoksija
 estejuoksu	NOUN	este{WB}juoksu
@@ -11264,6 +11370,7 @@ etäluettavuus	NOUN	etä{WB}luettavuus
 etämuisti	NOUN	etä{WB}muisti
 etämyynti	NOUN	etä{WB}myynti
 etäopetus	NOUN	etä{WB}opetus
+etäopiskelija	NOUN	etä{WB}opiskelija
 etäopiskelu	NOUN	etä{WB}opiskelu
 etäostos	NOUN	etä{WB}ostos
 etäpesäke	NOUN	etä{WB}pesäke
@@ -11346,6 +11453,7 @@ eväsvoileipä	NOUN	eväs{WB}voi{WB}leipä
 evävakain	NOUN	evä{WB}vakain
 ewe-kansa	NOUN	ewe-kansa
 f-molli	NOUN	f-molli
+faaraokoira	NOUN	faarao{WB}koira
 faaraomuurahainen	NOUN	faarao{WB}muurahainen
 faaraorotta	NOUN	faarao{WB}rotta
 faasinmuutos	NOUN	faasin{WB}muutos
@@ -11833,6 +11941,7 @@ golfvaruste	NOUN	golf{WB}varuste
 gonadoblastooma	NOUN	gonado{WB}blastooma
 gonadoliberiini	NOUN	gonado{WB}liberiini
 gonadotropiini	NOUN	gonado{WB}tropiini
+goottilaistyyli	NOUN	goottilais{WB}tyyli
 gorgonzolajuusto	NOUN	gorgonzola{WB}juusto
 gorgonzolanjuusto	NOUN	gorgonzolan{WB}juusto
 gospelkuoro	NOUN	gospel{WB}kuoro
@@ -11907,6 +12016,7 @@ groteskitaide	NOUN	groteski{WB}taide
 gruyèrejuusto	NOUN	gruyère{WB}juusto
 gruyèrenjuusto	NOUN	gruyèren{WB}juusto
 grynderitoiminta	NOUN	grynderi{WB}toiminta
+grönlanninhai	NOUN	grönlannin{WB}hai
 grönlanninhylje	NOUN	grönlannin{WB}hylje
 grönlanninsolmu	NOUN	grönlannin{WB}solmu
 grönlanninvalas	NOUN	grönlannin{WB}valas
@@ -11927,6 +12037,7 @@ gyrokopteri	NOUN	gyro{WB}kopteri
 gyroskooppi	NOUN	gyro{WB}skooppi
 h-molli	NOUN	h-molli
 haahkanuntuva	NOUN	haahkan{WB}untuva
+haahkanuntuvapeite	NOUN	haahka{WB}untuva{WB}peite
 haaksirikko	NOUN	haaksi{WB}rikko
 haaksirikkoinen	NOUN	haaksi{WB}rikkoinen
 haaksirikkoutua	VERB	haaksi{WB}rikkoutua
@@ -12199,6 +12310,7 @@ hakukomitea	NOUN	haku{WB}komitea
 hakukone	NOUN	haku{WB}kone
 hakukoneoptimointi	NOUN	haku{WB}kone{WB}optimointi
 hakulaite	NOUN	haku{WB}laite
+hakulause	NOUN	haku{WB}lause
 hakuohjelma	NOUN	haku{WB}ohjelma
 hakupaperit	NOUN	haku{WB}paperit
 hakuprofiili	NOUN	haku{WB}profiili
@@ -12278,6 +12390,7 @@ hallintolaki	NOUN	hallinto{WB}laki
 hallintolupa	NOUN	hallinto{WB}lupa
 hallintomenettely	NOUN	hallinto{WB}menettely
 hallintomies	NOUN	hallinto{WB}mies
+hallintomuoto	NOUN	hallinto{WB}muoto
 hallintoneuvos	NOUN	hallinto{WB}neuvos
 hallintoneuvosto	NOUN	hallinto{WB}neuvosto
 hallintopiiri	NOUN	hallinto{WB}piiri
@@ -12647,6 +12760,7 @@ hapsureunainen	ADJ	hapsu{WB}reunainen
 harajuuri	NOUN	hara{WB}juuri
 harakankello	NOUN	harakan{WB}kello
 harakankeltano	NOUN	harakan{WB}keltano
+harakanmarja	NOUN	harakka{WB}marja
 harakanpelätin	NOUN	harakan{WB}pelätin
 harakanpesä	NOUN	harakan{WB}pesä
 harakanvarvas	NOUN	harakan{WB}varvas
@@ -13262,6 +13376,7 @@ heinäpaali	NOUN	heinä{WB}paali
 heinäpelto	NOUN	heinä{WB}pelto
 heinäperhonen	NOUN	heinä{WB}perhonen
 heinäpouta	NOUN	heinä{WB}pouta
+heinäpuukasvi	NOUN	heinä{WB}puu{WB}kasvi
 heinäratamo	NOUN	heinä{WB}ratamo
 heinäreki	NOUN	heinä{WB}reki
 heinäruko	NOUN	heinä{WB}ruko
@@ -13274,6 +13389,7 @@ heinätavi	NOUN	heinä{WB}tavi
 heinäteline	NOUN	heinä{WB}teline
 heinätyö	NOUN	heinä{WB}työ
 heinävarasto	NOUN	heinä{WB}varasto
+heinävero	NOUN	heinä{WB}vero
 heinävetinen	ADJ	heinä{WB}vetinen
 heinävita	NOUN	heinä{WB}vita
 heinävuosi	NOUN	heinä{WB}vuosi
@@ -13734,6 +13850,7 @@ heptahydraatti	NOUN	hepta{WB}hydraatti
 herajuusto	NOUN	hera{WB}juusto
 herakalvo	NOUN	hera{WB}kalvo
 herastuomari	NOUN	heras{WB}tuomari
+heratiiviste	NOUN	hera{WB}tiiviste
 herefordrotu	NOUN	hereford{WB}rotu
 herhiläispesä	NOUN	herhiläis{WB}pesä
 herjakirjoitus	NOUN	herja{WB}kirjoitus
@@ -14114,6 +14231,7 @@ hienosahata	VERB	hieno{WB}sahata
 hienosahaus	NOUN	hieno{WB}sahaus
 hienosaippua	NOUN	hieno{WB}saippua
 hienosokeri	NOUN	hieno{WB}sokeri
+hienostoalue	NOUN	hienosto{WB}alue
 hienostonainen	NOUN	hienosto{WB}nainen
 hienosyinen	ADJ	hieno{WB}syinen
 hienosäikeinen	ADJ	hieno{WB}säikeinen
@@ -14154,6 +14272,7 @@ hietalilja	NOUN	hieta{WB}lilja
 hietamaa	NOUN	hieta{WB}maa
 hietamato	NOUN	hieta{WB}mato
 hietamehiläinen	NOUN	hieta{WB}mehiläinen
+hietamonninen	NOUN	hieta{WB}monninen
 hietamoreenimaa	NOUN	hieta{WB}moreeni{WB}maa
 hietapistiäinen	NOUN	hieta{WB}pistiäinen
 hietapussihiiri	NOUN	hieta{WB}pussi{WB}hiiri
@@ -14237,6 +14356,7 @@ hiiliastia	NOUN	hiili{WB}astia
 hiiliatomi	NOUN	hiili{WB}atomi
 hiilidioksidi	NOUN	hiili{WB}dioksidi
 hiilidioksidiekvivalentti	NOUN	hiili{WB}dioksidi{WB}ekvivalentti
+hiilidioksidipitoisuus	NOUN	hiili{WB}di{WB}oksi{WB}di{WB}pitoisuus
 hiilidioksiditon	ADJ	hiili{WB}di{WB}oksiditon
 hiilidioksidituotanto	NOUN	hiili{WB}dioksidi{WB}tuotanto
 hiilidisulfidi	NOUN	hiili{WB}disulfidi
@@ -14262,6 +14382,7 @@ hiilikala	NOUN	hiili{WB}kala
 hiilikausi	NOUN	hiili{WB}kausi
 hiilikautinen	ADJ	hiili{WB}kautinen
 hiilikenttä	NOUN	hiili{WB}kenttä
+hiilikerros	NOUN	hiili{WB}kerros
 hiiliketju	NOUN	hiili{WB}ketju
 hiilikierto	NOUN	hiili{WB}kierto
 hiilikoukku	NOUN	hiili{WB}koukku
@@ -14338,6 +14459,7 @@ hiirennakki	NOUN	hiiren{WB}nakki
 hiirenohra	NOUN	hiiren{WB}ohra
 hiirenpesä	NOUN	hiiren{WB}pesä
 hiirenporras	NOUN	hiiren{WB}porras
+hiirenpyydys	NOUN	hiiren{WB}pyydys
 hiirenpyytäjä	NOUN	hiiren{WB}pyytäjä
 hiirenruis	NOUN	hiiren{WB}ruis
 hiirensammal	NOUN	hiiren{WB}sammal
@@ -14750,6 +14872,7 @@ hoitoonohjaus	NOUN	hoitoon{WB}ohjaus
 hoitopaikka	NOUN	hoito{WB}paikka
 hoitopäivä	NOUN	hoito{WB}päivä
 hoitopöytä	NOUN	hoito{WB}pöytä
+hoitoraha	NOUN	hoito{WB}raha
 hoitorengas	NOUN	hoito{WB}rengas
 hoitosuhde	NOUN	hoito{WB}suhde
 hoitotestamentti	NOUN	hoito{WB}testamentti
@@ -14763,6 +14886,7 @@ hoitovahinko	NOUN	hoito{WB}vahinko
 hoitovapaa	NOUN	hoito{WB}vapaa
 hoitovaste	NOUN	hoito{WB}vaste
 hoitovastike	NOUN	hoito{WB}vastike
+hoitovastikejäämä	NOUN	hoito{WB}vastike{WB}jäämä
 hoitovesi	NOUN	hoito{WB}vesi
 hoitovirhe	NOUN	hoito{WB}virhe
 hoitovoide	NOUN	hoito{WB}voide
@@ -15554,6 +15678,7 @@ hydroksibentseeni	NOUN	hydroksi{XB}bentseeni
 hydroksibutyylimetyylieetteri	NOUN	hydroksi{WB}butyyli{WB}metyyli{WB}eetteri
 hydroksiklorokiini	NOUN	hydroksi{WB}klorokiini
 hydroksipetidiini	NOUN	hydroksi{WB}peti{WB}diini
+hydroksipropyyli	NOUN	hydroksi{WB}propyyli
 hydroksitridekyyli	NOUN	hydroksi{WB}tridekyyli
 hydroksyyliradikaali	NOUN	hydroksyyli{WB}radikaali
 hydroksyyliryhmä	NOUN	hydroksyyli{WB}ryhmä
@@ -15881,6 +16006,7 @@ hyönteiskarkotin	NOUN	hyönteis{WB}karkotin
 hyönteislaji	NOUN	hyönteis{WB}laji
 hyönteismaailma	NOUN	hyönteis{WB}maailma
 hyönteismyrkky	NOUN	hyönteis{WB}myrkky
+hyönteisparvi	NOUN	hyönteis{WB}parvi
 hyönteispölytys	NOUN	hyönteis{WB}pölytys
 hyönteisruoka	NOUN	hyönteis{WB}ruoka
 hyönteissuosija	NOUN	hyönteis{WB}suosija
@@ -16317,6 +16443,7 @@ idännaakka	NOUN	itä{WB}naakka
 idänpikkuliitäjä	NOUN	idän{WB}pikku{WB}-liitäjä
 idänplataani	NOUN	idän{WB}plataani
 idänpolitiikka	NOUN	idän{WB}politiikka
+idänpäästäinen	NOUN	idän{WB}päästäinen
 idänsuhteet	NOUN	idän{WB}suhteet
 idäntuija	NOUN	idän{WB}tuija
 idäntuonti	NOUN	idän{WB}tuonti
@@ -16453,6 +16580,7 @@ ihmissyöjä	NOUN	ihmis{WB}syöjä
 ihmissyöjäheimo	NOUN	ihmis{WB}syöjä{WB}heimo
 ihmissyönti	NOUN	ihmis{WB}syönti
 ihmistaimi	NOUN	ihmis{WB}taimi
+ihmistaito	NOUN	ihmis{WB}taito
 ihmistavat	NOUN	ihmis{WB}tavat
 ihmistenvälinen	ADJ	ihmisten{WB}välinen
 ihmistiede	NOUN	ihmis{WB}tiede
@@ -16955,6 +17083,7 @@ ilmoittautumispiste	NOUN	ilmoittautumis{WB}piste
 ilmoittelukampanja	NOUN	ilmoittelu{WB}kampanja
 ilmoitusasia	NOUN	ilmoitus{WB}asia
 ilmoitushinta	NOUN	ilmoitus{WB}hinta
+ilmoitusjakso	NOUN	ilmoitus{WB}jakso
 ilmoituskaappi	NOUN	ilmoitus{WB}kaappi
 ilmoituslehti	NOUN	ilmoitus{WB}lehti
 ilmoitusluontoinen	ADJ	ilmoitus{WB}luontoinen
@@ -17140,6 +17269,7 @@ imukyky	NOUN	imu{WB}kyky
 imukykyinen	ADJ	imu{WB}kykyinen
 imukärhivilliviini	NOUN	imukärhi{WB}villiviini
 imukärsä	NOUN	imu{WB}kärsä
+imulaite	NOUN	imu{WB}laite
 imulevykala	NOUN	imulevy{WB}kala
 imuliina	NOUN	imu{WB}liina
 imumato	NOUN	imu{WB}mato
@@ -17272,6 +17402,7 @@ insinööritaito	NOUN	insinööri{WB}taito
 insinööritiede	NOUN	insinööri{WB}tiede
 insinööritoimisto	NOUN	insinööri{WB}toimisto
 insinööriupseeri	NOUN	insinööri{WB}upseeri
+insolvenssioikeus	NOUN	insolvenssi{WB}oikeus
 inssiajo	NOUN	inssi{WB}ajo
 instabiiliteetti	NOUN	in{WB}stabiiliteetti
 instrumentaalimusiikki	NOUN	instrumentaali{WB}musiikki
@@ -18294,6 +18425,7 @@ jalosukuisuus	NOUN	jalo{WB}sukuisuus
 jalosydäminen	ADJ	jalo{WB}sydäminen
 jalosydämisyys	NOUN	jalo{WB}sydämisyys
 jaloteräs	NOUN	jalo{WB}teräs
+jaloverso	NOUN	jalo{WB}verso
 jaloviina	NOUN	jalo{WB}viina
 jalusköysi	NOUN	jalus{WB}köysi
 jalusraksi	NOUN	jalus{WB}raksi
@@ -18522,6 +18654,7 @@ johdonmukainen	ADJ	johdon{WB}mukainen
 johdonmukaisesti	ADV	johdon{WB}mukaisesti
 johdonmukaistaa	VERB	johdon{WB}mukaistaa
 johdonmukaisuus	NOUN	johdon{WB}mukaisuus
+johimbiinihappo	NOUN	johimbiini{WB}happo
 johtajalääkäri	NOUN	johtaja{WB}lääkäri
 johtajankyky	NOUN	johtajan{WB}kyky
 johtajanominaisuus	NOUN	johtajan{WB}ominaisuus
@@ -20147,6 +20280,7 @@ kaasutusaine	NOUN	kaasutus{WB}aine
 kaasuvakio	NOUN	kaasu{WB}vakio
 kaasuvalo	NOUN	kaasu{WB}valo
 kaasuvaroitin	NOUN	kaasu{WB}varoitin
+kaasuvirtaus	NOUN	kaasu{WB}virtaus
 kaasuvoimalaitos	NOUN	kaasu{WB}voima{WB}laitos
 kaasuyhtiö	NOUN	kaasu{WB}yhtiö
 kaasuöljy	NOUN	kaasu{WB}öljy
@@ -20814,6 +20948,7 @@ kaliumalumiinisulfaatti	NOUN	kalium{WB}alumiini{WB}sulfaatti
 kaliumaluna	NOUN	kalium{WB}aluna
 kaliumbikarbonaatti	NOUN	kalium{WB}bikarbonaatti
 kaliumbromaatti	NOUN	kalium{WB}bromaatti
+kaliumbromaattiliuos	NOUN	kalium{WB}bromaatti{WB}liuos
 kaliumbromidi	NOUN	kalium{WB}bromidi
 kaliumdimetyyliditiokarbamaatti	NOUN	kalium{WB}di{WB}metyyli{WB}ditiokarbamaatti
 kaliumdivetyortofosfaattiliuos	NOUN	kalium{WB}di{WB}vety{WB}ortofosfaatti{WB}liuos
@@ -21014,6 +21149,7 @@ kaltoinkohdella	VERB	kaltoin{WB}kohdella
 kaltoinkohtelija	NOUN	kaltoin{WB}kohtelija
 kalukukkaro	NOUN	kalu{WB}kukkaro
 kalupakki	NOUN	kalu{WB}pakki
+kalusteharja	NOUN	kaluste{WB}harja
 kalustohankinta	NOUN	kalusto{WB}hankinta
 kalustoluettelo	NOUN	kalusto{WB}luettelo
 kalustopula	NOUN	kalusto{WB}pula
@@ -21331,6 +21467,7 @@ kannuspyörä	NOUN	kannus{WB}pyörä
 kannusruoho	NOUN	kannus{WB}ruoho
 kannussinisiipi	NOUN	kannus{WB}sini{WB}siipi
 kannustejärjestelmä	NOUN	kannuste{WB}järjestelmä
+kannustepalkkio	NOUN	kannuste{WB}palkkio
 kannustinkarttuma	NOUN	kannustin{WB}karttuma
 kannustinloukku	NOUN	kannustin{WB}loukku
 kannustinohjelma	NOUN	kannustin{WB}ohjelma
@@ -22120,6 +22257,7 @@ kartografi	NOUN	karto{WB}grafi
 kartografia	NOUN	karto{WB}grafia
 kartogrammi	NOUN	karto{WB}grammi
 karttaharjoitus	NOUN	kartta{WB}harjoitus
+karttahuone	NOUN	kartta{WB}huone
 karttajäkälä	NOUN	kartta{WB}jäkälä
 karttakeppi	NOUN	kartta{WB}keppi
 karttakirja	NOUN	kartta{WB}kirja
@@ -22304,6 +22442,7 @@ kastanjanruskea	NOUN	kastanjan{WB}ruskea
 kastanjaperäkipuaja	NOUN	kastanja{WB}perä{WB}kipuaja
 kastanjapuu	NOUN	kastanja{WB}puu
 kastanjarastuli	NOUN	kastanja{WB}rastuli
+kastanjasirppitimali	NOUN	kastanja{WB}sirppi{WB}timali
 kastanjasädekaisla	NOUN	kastanja{WB}sädekaisla
 kasteallas	NOUN	kaste{WB}allas
 kasteenraikas	ADJ	kasteen{WB}raikas
@@ -24074,12 +24213,14 @@ keskikaari	NOUN	keski{WB}kaari
 keskikaide	NOUN	keski{WB}kaide
 keskikaista	NOUN	keski{WB}kaista
 keskikalja	NOUN	keski{WB}kalja
+keskikappale	PROPN	keski{WB}kappale
 keskikasvu	NOUN	keski{WB}kasvu
 keskikaupunki	NOUN	keski{WB}kaupunki
 keskikenttä	NOUN	keski{WB}kenttä
 keskikenttämies	NOUN	keski{WB}kenttä{WB}mies
 keskikenttäpelaaja	NOUN	keski{WB}kenttä{WB}pelaaja
 keskikesä	NOUN	keski{WB}kesä
+keskiketterä	NOUN	keski{WB}ketterä
 keskikohta	NOUN	keski{WB}kohta
 keskikoko	NOUN	keski{WB}koko
 keskikokoinen	ADJ	keski{WB}kokoinen
@@ -24155,6 +24296,7 @@ keskiranka	NOUN	keski{WB}ranka
 keskiraskas	ADJ	keski{WB}raskas
 keskiruumis	NOUN	keski{WB}ruumis
 keskiryhmä	NOUN	keski{WB}ryhmä
+keskisalko	NOUN	keski{WB}salko
 keskisarja	NOUN	keski{WB}sarja
 keskisarka	NOUN	keski{WB}sarka
 keskisormi	NOUN	keski{WB}sormi
@@ -25049,6 +25191,7 @@ kiihotusaine	NOUN	kiihotus{WB}aine
 kiihotuspropaganda	NOUN	kiihotus{WB}propaganda
 kiihotustila	NOUN	kiihotus{WB}tila
 kiihotustoiminta	NOUN	kiihotus{WB}toiminta
+kiihtelysvaaralainen	NOUN	kiihtelys{WB}vaaralainen
 kiihtymystila	NOUN	kiihtymys{WB}tila
 kiihtyvyysmittari	NOUN	kiihtyvyys{WB}mittari
 kiikarikivääri	NOUN	kiikari{WB}kivääri
@@ -25128,6 +25271,7 @@ kiinankeltakärhö	NOUN	kiinankelta{WB}kärhö
 kiinankielinen	ADJ	kiinan{WB}kielinen
 kiinankreppi	NOUN	kiinan{WB}kreppi
 kiinankuori	NOUN	kiinan{WB}kuori
+kiinankutrio	NOUN	kiina{WB}kutrio
 kiinanlaikkuvehka	NOUN	kiinanlaikku{WB}vehka
 kiinanneilikka	NOUN	kiinan{WB}neilikka
 kiinanpalatsikoira	NOUN	kiinan{WB}palatsi{WB}koira
@@ -26357,6 +26501,7 @@ kloorifluorihiilivety	NOUN	kloorifluori{WB}hiilivety
 kloorihapoke	NOUN	kloori{WB}hapoke
 kloorihappo	NOUN	kloori{WB}happo
 kloorikalkki	NOUN	kloori{WB}kalkki
+klooripentafluorietaani	NOUN	kloori{WB}penta{WB}fluori{WB}etaani
 klooripommi	NOUN	kloori{WB}pommi
 klooripromatsiini	NOUN	kloori{WB}promatsiini
 klooripropanoli	NOUN	kloori{WB}propanoli
@@ -26588,6 +26733,7 @@ koirahyökkäys	NOUN	koira{WB}hyökkäys
 koirakammo	NOUN	koira{WB}kammo
 koirakilpailu	NOUN	koira{WB}kilpailu
 koirakoulu	NOUN	koira{WB}koulu
+koirakusu	NOUN	koira{WB}kusu
 koiralauma	NOUN	koira{WB}lauma
 koiralohi	NOUN	koira{WB}lohi
 koirametsästys	NOUN	koira{WB}metsästys
@@ -26794,6 +26940,7 @@ kokoonkutsuja	NOUN	kokoon{WB}kutsuja
 kokoonpanija	NOUN	kokoon{WB}panija
 kokoonpanna	VERB	kokoon{WB}panna
 kokoonpano	NOUN	kokoon{WB}pano
+kokoonpanoaika	NOUN	kokoon{WB}pano{WB}aika
 kokoonpanolaitos	NOUN	kokoonpano{WB}laitos
 kokoonpanolinja	NOUN	kokoonpano{WB}linja
 kokoonpantava	ADJ	kokoon{WB}pantava
@@ -28113,6 +28260,7 @@ kotitalousopettaja	NOUN	koti{WB}talous{WB}opettaja
 kotitalousopetus	NOUN	koti{WB}talous{WB}opetus
 kotitalousoppi	NOUN	kotitalous{WB}oppi
 kotitalousoppilaitos	NOUN	koti{WB}talous{WB}oppi{WB}laitos
+kotitaloustarvike	NOUN	koti{WB}talous{WB}tarvike
 kotitalousteknikko	NOUN	koti{WB}talous{WB}teknikko
 kotitaloustyöntekijä	NOUN	koti{WB}talous{WB}työn{WB}tekijä
 kotitarkastus	NOUN	koti{WB}tarkastus
@@ -28365,6 +28513,7 @@ kovakallo	NOUN	kova{WB}kallo
 kovakalloinen	ADJ	kova{WB}kalloinen
 kovakalvo	NOUN	kova{WB}kalvo
 kovakantinen	NOUN	kova{WB}kantinen
+kovakoodata	VERB	kova{WB}koodata
 kovakorvainen	ADJ	kova{WB}korvainen
 kovakourainen	ADJ	kova{WB}kourainen
 kovakouraisemmin	ADV	kova{WB}kourainen
@@ -28778,6 +28927,7 @@ kukkotappelu	NOUN	kukko{WB}tappelu
 kukkotappeluareena	NOUN	kukkotappelu{WB}areena
 kukkuramitta	NOUN	kukkura{WB}mitta
 kukkurapäinen	ADJ	kukkura{WB}päinen
+kukkurapää	ADJ	kukkura{WB}pää
 kukkurapää	NOUN	kukkura{WB}pää
 kukoistusaika	NOUN	kukoistus{WB}aika
 kukoistuskausi	NOUN	kukoistus{WB}kausi
@@ -28994,6 +29144,7 @@ kultakoru	NOUN	kulta{WB}koru
 kultakoruahven	NOUN	kulta{WB}koru{WB}ahven
 kultakorva	NOUN	kulta{WB}korva
 kultakruunu	NOUN	kulta{WB}kruunu
+kultakulmasirkku	NOUN	kulta{WB}kulma{WB}sirkku
 kultakuore	NOUN	kulta{WB}kuore
 kultakuoriainen	NOUN	kulta{WB}kuoriainen
 kultakutri	NOUN	kulta{WB}kutri
@@ -29775,6 +29926,7 @@ kurkistusneuvottelu	NOUN	kurkistus{WB}neuvottelu
 kurkkukaramelli	NOUN	kurkku{WB}karamelli
 kurkkukasvi	NOUN	kurkku{WB}kasvi
 kurkkukipu	NOUN	kurkku{WB}kipu
+kurkkulaulaja	NOUN	kurkku{WB}laulaja
 kurkkulava	NOUN	kurkku{WB}lava
 kurkkumikrofoni	NOUN	kurkku{WB}mikrofoni
 kurkkumätä	NOUN	kurkku{WB}mätä
@@ -30817,6 +30969,7 @@ kysymyssarja	NOUN	kysymys{WB}sarja
 kysyntäinflaatio	NOUN	kysyntä{WB}inflaatio
 kytkentäjohto	NOUN	kytkentä{WB}johto
 kytkentäkaavio	NOUN	kytkentä{WB}kaavio
+kytkinasema	NOUN	kytkin{WB}asema
 kytkinlaitos	NOUN	kytkin{WB}laitos
 kytkinpoljin	NOUN	kytkin{WB}poljin
 kytkykauppa	NOUN	kytky{WB}kauppa
@@ -30834,6 +30987,7 @@ kyyhkysenliha	NOUN	kyyhkysen{WB}liha
 kyyhkysenpoikanen	NOUN	kyyhkysen{WB}poikanen
 kyyhkyslakka	NOUN	kyyhkys{WB}lakka
 kyyhkysparvi	NOUN	kyyhkys{WB}parvi
+kyyjärveläinen	NOUN	kyy{WB}järveläinen
 kyykkyasento	NOUN	kyykky{WB}asento
 kyykkyhyppely	NOUN	kyykky{WB}hyppely
 kyykkyhyppy	NOUN	kyykky{WB}hyppy
@@ -31572,6 +31726,7 @@ kääntöympyrä	NOUN	kääntö{WB}ympyrä
 kääpiöbanaani	NOUN	kääpiö{WB}banaani
 kääpiöesikko	NOUN	kääpiö{WB}esikko
 kääpiöhai	NOUN	kääpiö{WB}hai
+kääpiöhamsteri	NOUN	kääpiö{WB}hamsteri
 kääpiöhaukka	NOUN	kääpiö{WB}haukka
 kääpiöhevonen	NOUN	kääpiö{WB}hevonen
 kääpiöhevosenkenkäyökkö	NOUN	kääpiö{WB}hevosen{WB}kenkä{WB}yökkö
@@ -32095,6 +32250,7 @@ laitevirhe	NOUN	laite{WB}virhe
 laitosemäntä	NOUN	laitos{WB}emäntä
 laitoshuoltaja	NOUN	laitos{WB}huoltaja
 laitoskeittiö	NOUN	laitos{WB}keittiö
+laitosmies	NOUN	laitos{WB}mies
 laitospalvelu	NOUN	laitos{WB}palvelu
 laitteistovika	NOUN	laitteisto{WB}vika
 laiturimaksu	NOUN	laituri{WB}maksu
@@ -32132,6 +32288,7 @@ laivastomessinki	NOUN	laivasto{WB}messinki
 laivastometalli	NOUN	laivasto{WB}metalli
 laivastoministeri	NOUN	laivasto{WB}ministeri
 laivastonsininen	ADJ	laivaston{WB}sininen
+laivastonsininen	NOUN	laivaston{WB}sininen
 laivastoyksikkö	NOUN	laivasto{WB}yksikkö
 laivatehdas	NOUN	laiva{WB}tehdas
 laivatoukka	NOUN	laiva{WB}toukka
@@ -32197,6 +32354,7 @@ lakkautuspalkka	NOUN	lakkautus{WB}palkka
 lakkautustila	NOUN	lakkautus{WB}tila
 lakkavaha	NOUN	lakka{WB}vaha
 lakkaväri	NOUN	lakka{WB}väri
+lakkimakaki	NOUN	lakki{WB}makaki
 lakkipuu	NOUN	lakki{WB}puu
 lakkireuhka	NOUN	lakki{WB}reuhka
 lakkisieni	NOUN	lakki{WB}sieni
@@ -32701,6 +32859,7 @@ laskuvarjourheilu	NOUN	lasku{WB}varjo{WB}urheilu
 laskuvesi	NOUN	lasku{WB}vesi
 laskuviivain	NOUN	lasku{WB}viivain
 laskuvirhe	NOUN	lasku{WB}virhe
+laskuvirtaus	NOUN	lasku{WB}virtaus
 lassakuume	NOUN	lassa{WB}kuume
 lassomies	NOUN	lasso{WB}mies
 lastanmuotoinen	ADJ	lastan{WB}muotoinen
@@ -32709,6 +32868,7 @@ lastauskonossementti	NOUN	lastaus{WB}konossementti
 lastausmenetelmä	NOUN	lastaus{WB}menetelmä
 lastenhuonekalu	NOUN	lasten{WB}huone{WB}kalu
 lastenkasvatus	NOUN	lasten{WB}kasvatus
+lastenkirurgi	NOUN	lasten{WB}kirurgi
 lastenkirurgia	NOUN	lasten{WB}kirurgia
 lastenkoti	NOUN	lasten{WB}koti
 lastenlapsi	NOUN	lasten{WB}lapsi
@@ -32737,6 +32897,7 @@ lasvegasilainen	NOUN	las{WB}vegasilainen
 latausgeneraattori	NOUN	lataus{WB}generaattori
 latausjännite	NOUN	lataus{WB}jännite
 latauslaite	NOUN	lataus{WB}laite
+latauspiste	NOUN	lataus{WB}piste
 latauspuikko	NOUN	lataus{WB}puikko
 lataussäädin	NOUN	lataus{WB}säädin
 latausventtiili	NOUN	lataus{WB}venttiili
@@ -33265,6 +33426,7 @@ leikkauspiste	NOUN	leikkaus{WB}piste
 leikkauspotilas	NOUN	leikkaus{WB}potilas
 leikkauspöytä	NOUN	leikkaus{WB}pöytä
 leikkaussali	NOUN	leikkaus{WB}sali
+leikkaussuora	NOUN	leikkaus{WB}suora
 leikkausveitsi	NOUN	leikkaus{WB}veitsi
 leikkausviilto	NOUN	leikkaus{WB}viilto
 leikkausviiva	NOUN	leikkaus{WB}viiva
@@ -34007,6 +34169,7 @@ lihaskouristus	NOUN	lihas{WB}kouristus
 lihaskramppi	NOUN	lihas{WB}kramppi
 lihaskudos	NOUN	lihas{WB}kudos
 lihaskuntotesti	NOUN	lihas{WB}kunto{WB}testi
+lihaskäämi	NOUN	lihas{WB}käämi
 lihasmaha	NOUN	lihas{WB}maha
 lihasmuisti	NOUN	lihas{WB}muisti
 lihasoppa	NOUN	liha{WB}soppa
@@ -34193,6 +34356,7 @@ liikennetukos	NOUN	liikenne{WB}tukos
 liikenneturma	NOUN	liikenne{WB}turma
 liikenneturvallisuus	NOUN	liikenne{WB}turvallisuus
 liikennetutka	NOUN	liikenne{WB}tutka
+liikennetutkija	NOUN	liikenne{WB}tutkija
 liikennetutkimus	NOUN	liikenne{WB}tutkimus
 liikennevahinko	NOUN	liikenne{WB}vahinko
 liikennevakuutus	NOUN	liikenne{WB}vakuutus
@@ -34440,6 +34604,7 @@ likimäärä	NOUN	liki{WB}määrä
 likimääräinen	ADJ	liki{WB}määräinen
 likimääräismenetelmä	NOUN	liki{WB}määräis{WB}menetelmä
 likinäkö	NOUN	liki{WB}näkö
+likiverkko	NOUN	liki{WB}verkko
 likoeläin	NOUN	liko{WB}eläin
 likomärkä	ADJ	liko{WB}märkä
 likusteriaita	NOUN	likusteri{WB}aita
@@ -35460,6 +35625,7 @@ lumikola	NOUN	lumi{WB}kola
 lumikuuro	NOUN	lumi{WB}kuuro
 lumikämmekkä	NOUN	lumi{WB}kämmekkä
 lumilakeus	NOUN	lumi{WB}lakeus
+lumilammas	NOUN	lumi{WB}lammas
 lumilapio	NOUN	lumi{WB}lapio
 lumilauta	NOUN	lumi{WB}lauta
 lumilautailija	NOUN	lumi{WB}lautailija
@@ -36252,6 +36418,7 @@ lähettipoika	NOUN	lähetti{WB}poika
 lähettityttö	NOUN	lähetti{WB}tyttö
 lähettiyhteys	NOUN	lähetti{WB}yhteys
 lähetysaika	NOUN	lähetys{WB}aika
+lähetysaikataulu	NOUN	lähetys{WB}aika{WB}taulu
 lähetysalue	NOUN	lähetys{WB}alue
 lähetysantenni	NOUN	lähetys{WB}antenni
 lähetysasema	NOUN	lähetys{WB}asema
@@ -36288,6 +36455,7 @@ lähiesihenkilö	NOUN	lähi{WB}esi{WB}henkilö
 lähietäisyys	NOUN	lähi{WB}etäisyys
 lähihistoria	NOUN	lähi{WB}historia
 lähihoitaja	NOUN	lähi{WB}hoitaja
+lähihuoltajuus	NOUN	lähi{WB}huoltajuus
 lähijohtaja	NOUN	lähi{WB}johtaja
 lähijuna	NOUN	lähi{WB}juna
 lähikasvattaja	NOUN	lähi{WB}kasvattaja
@@ -36613,6 +36781,7 @@ lännensinivatukka	NOUN	lännensini{WB}vatukka
 lännensorsimo	NOUN	lännen{WB}sorsimo
 lännensuhteet	NOUN	lännen{WB}suhteet
 lännentrumpettipuu	NOUN	lännentrumpetti{WB}puu
+lännentöyhtöviheltäjä	NOUN	länsi{WB}töyhtö{WB}viheltäjä
 lännenvanamo	NOUN	lännen{WB}vanamo
 lännenvesikrassi	NOUN	lännen{WB}vesikrassi
 länsiafrikkalainen	NOUN	länsi{WB}afrikkalainen
@@ -36936,6 +37105,7 @@ maahockeypallo	NOUN	maahockey{WB}pallo
 maahorisontti	NOUN	maa{WB}horisontti
 maahumala	NOUN	maa{WB}humala
 maailma	NOUN	maa{XB}ilma
+maailmakokemus	NOUN	maa{WB}ilma{WB}kokemus
 maailmalaajuinen	ADJ	maailma{WB}laajuinen
 maailmallinen	ADJ	maa{XB}ilmallinen
 maailmallisuus	NOUN	maa{XB}ilmallisuus
@@ -37438,6 +37608,7 @@ maaseutukiertue	NOUN	maa{WB}seutu{WB}kiertue
 maaseutukunta	NOUN	maa{WB}seutu{WB}kunta
 maaseutulehdistö	NOUN	maa{WB}seutu{WB}lehdistö
 maaseutulehti	NOUN	maa{WB}seutu{WB}lehti
+maaseutumaantiede	NOUN	maa{WB}seutu{WB}maa{WB}tiede
 maaseutumainen	ADJ	maa{WB}seutumainen
 maaseutumaisema	NOUN	maa{WB}seutu{WB}maisema
 maaseutuneuvonta	NOUN	maa{WB}seutu{WB}neuvonta
@@ -37892,6 +38063,7 @@ maitokahvi	NOUN	maito{WB}kahvi
 maitokannu	NOUN	maito{WB}kannu
 maitokauppa	NOUN	maito{WB}kauppa
 maitokiisseli	NOUN	maito{WB}kiisseli
+maitokivi	NOUN	maito{WB}kivi
 maitokumina	NOUN	maito{WB}kumina
 maitokuume	NOUN	maito{WB}kuume
 maitokvartsi	NOUN	maito{WB}kvartsi
@@ -38132,6 +38304,7 @@ maksuvälinepetos	NOUN	maksu{WB}väline{WB}petos
 makuaine	NOUN	maku{WB}aine
 makuaisti	NOUN	maku{WB}aisti
 makuaistimus	NOUN	maku{WB}aistimus
+makuakielet	NOUN	makua{WB}kielet
 makuakieli	NOUN	makua{WB}kieli
 makuasia	NOUN	maku{WB}asia
 makuelin	NOUN	maku{WB}elin
@@ -38418,6 +38591,7 @@ marjapussi	NOUN	marja{WB}pussi
 marjapuuro	NOUN	marja{WB}puuro
 marjapuuronpunainen	ADJ	marja{WB}puuron{WB}punainen
 marjasato	NOUN	marja{WB}sato
+marjasinikuusama	NOUN	marja{WB}sini{WB}kuusama
 marjasose	NOUN	marja{WB}sose
 marjasäilyke	NOUN	marja{WB}säilyke
 marjaterttu	NOUN	marja{WB}terttu
@@ -38520,6 +38694,7 @@ marttyyrikuolema	NOUN	marttyyri{WB}kuolema
 marttyyrinkruunu	NOUN	marttyyrin{WB}kruunu
 marunakana	NOUN	maruna{WB}kana
 marunakaniini	NOUN	maruna{WB}kaniini
+marxismi-leninismi	NOUN	marxismi-leninismi
 masennuskausi	NOUN	masennus{WB}kausi
 masennuslääke	NOUN	masennus{WB}lääke
 masennuspotilas	NOUN	masennus{WB}potilas
@@ -38628,6 +38803,7 @@ mateluvaihde	NOUN	matelu{WB}vaihde
 mateluvauhti	NOUN	matelu{WB}vauhti
 matematiikanopettaja	NOUN	matematiikan{WB}opettaja
 matematiikkakone	NOUN	matematiikka{WB}kone
+matematiikkasuoritin	NOUN	matematiikka{WB}suoritin
 materiaaliapu	NOUN	materiaali{WB}apu
 materiaalihallinto	NOUN	materiaali{WB}hallinto
 materiaalilaskelma	NOUN	materiaali{WB}laskelma
@@ -38761,6 +38937,7 @@ matkavaluutta	NOUN	matka{WB}valuutta
 matkavaruste	NOUN	matka{WB}varuste
 matkavene	NOUN	matka{WB}vene
 matkaviestinliittymä	NOUN	matka{WB}viestin{WB}liittymä
+matkaviestintä	NOUN	matka{WB}viestintä
 matkaväsymys	NOUN	matka{WB}väsymys
 matkijalintu	NOUN	matkija{WB}lintu
 matkijapeukaloinen	NOUN	matkija{WB}peukaloinen
@@ -39567,6 +39744,7 @@ metapneumovirus	NOUN	meta{WB}pneumo{WB}virus
 metarunous	NOUN	meta{WB}runous
 metastaasi	NOUN	meta{WB}staasi
 metastaattinen	ADJ	meta{WB}staattinen
+metateoria	NOUN	meta{WB}teoria
 metelivesi	NOUN	meteli{WB}vesi
 meteoriparvi	NOUN	meteori{WB}parvi
 meteorisade	NOUN	meteori{WB}sade
@@ -39619,6 +39797,7 @@ metsäjänis	NOUN	metsä{WB}jänis
 metsäjätti	NOUN	metsä{WB}jätti
 metsäkaarti	NOUN	metsä{WB}kaarti
 metsäkaartilainen	NOUN	metsä{WB}kaartilainen
+metsäkaatopaikka	NOUN	metsä{WB}kaato{WB}paikka
 metsäkalkkarokäärme	NOUN	metsä{WB}kalkkarokäärme
 metsäkana	NOUN	metsä{WB}kana
 metsäkanalintu	NOUN	metsä{WB}kana{WB}lintu
@@ -40109,6 +40288,7 @@ miinuspiste	NOUN	miinus{WB}piste
 miinuspuoli	NOUN	miinus{WB}puoli
 mikinpensas	NOUN	mikin{WB}pensas
 mikkelinpäivä	NOUN	mikkelin{WB}päivä
+mikonatsoli	NOUN	mikko{WB}atsoli
 mikro-organismi	NOUN	mikro-organismi
 mikroaallot	NOUN	mikro{WB}aallot
 mikroaaltoantenni	NOUN	mikroaalto{WB}antenni
@@ -40414,6 +40594,7 @@ mittarinlukija	NOUN	mittarin{WB}lukija
 mittariperhonen	NOUN	mittari{WB}perhonen
 mittaritaulu	NOUN	mittari{WB}taulu
 mittasakset	NOUN	mitta{WB}sakset
+mittasarja	NOUN	mitta{WB}sarja
 mittasuhteet	NOUN	mitta{WB}suhteet
 mittatappio	NOUN	mitta{WB}tappio
 mittatarkka	ADJ	mitta{WB}tarkka
@@ -40642,6 +40823,7 @@ montessoripedagogiikka	NOUN	montessori{WB}pedagogiikka
 monumentaalitaide	NOUN	monumentaali{WB}taide
 moottoriajoneuvo	NOUN	moottori{WB}ajo{WB}neuvo
 moottoriajoneuvoliikenne	NOUN	moottori{WB}ajo{WB}neuvo{WB}liikenne
+moottoriajoneuvovero	NOUN	moottori{WB}ajo{WB}neuvo{WB}vero
 moottorialus	NOUN	moottori{WB}alus
 moottorijahti	NOUN	moottori{WB}jahti
 moottorijarrutus	NOUN	moottori{WB}jarrutus
@@ -41115,6 +41297,7 @@ muotohöylä	NOUN	muoto{WB}höylä
 muotoilugeeli	NOUN	muotoilu{WB}geeli
 muotoilujohtaminen	NOUN	muotoilu{WB}johtaminen
 muotoilurauta	NOUN	muotoilu{WB}rauta
+muotoilusavi	NOUN	muotoilu{WB}savi
 muotoiluvaahto	NOUN	muotoilu{WB}vaahto
 muotojyrsin	NOUN	muoto{WB}jyrsin
 muotokappale	NOUN	muoto{WB}kappale
@@ -41310,6 +41493,7 @@ museoesine	NOUN	museo{WB}esine
 museojuna	NOUN	museo{WB}juna
 museokama	NOUN	museo{WB}kama
 museokokoelma	NOUN	museo{WB}kokoelma
+museoliitto	NOUN	museo{WB}liitto
 museoneuvos	NOUN	museo{WB}neuvos
 museonhoitaja	NOUN	museo{WB}hoitaja
 museorata	NOUN	museo{WB}rata
@@ -41632,6 +41816,7 @@ muurauslauta	NOUN	muuraus{WB}lauta
 muuraussementti	NOUN	muuraus{WB}sementti
 muuraustyö	NOUN	muuraus{WB}työ
 muurihammastus	NOUN	muuri{WB}hammastus
+muurihauta	NOUN	muuri{WB}hauta
 muurilaasti	NOUN	muuri{WB}laasti
 muurinharja	NOUN	muurin{WB}harja
 muurinmurtaja	NOUN	muurin{WB}murtaja
@@ -42068,6 +42253,7 @@ määräaikaismaksu	NOUN	määrä{WB}aikais{WB}maksu
 määräaikaisobligaatio	NOUN	määräaikais{WB}obligaatio
 määräaikaistaa	VERB	määrä{WB}aikaistaa
 määräaikaistalletus	NOUN	määrä{WB}aikais{WB}talletus
+määräaikaistaminen	NOUN	määrä{WB}aikaistaminen
 määräaikaistarkastus	NOUN	määrä{WB}aikais{WB}tarkastus
 määräaikaistili	NOUN	määrä{WB}aikais{WB}tili
 määräaikaisuus	NOUN	määrä{WB}aikaisuus
@@ -42508,6 +42694,7 @@ natriumtripolyfosfaatti	NOUN	natrium{WB}tri{WB}poly{WB}fosfaatti
 natriumvetykarbonaatti	NOUN	natriumvety{WB}karbonaatti
 natronlipeä	NOUN	natron{WB}lipeä
 natsimeininki	NOUN	natsi{WB}meininki
+natsipropaganda	NOUN	natsi{WB}propaganda
 natsipuolue	NOUN	natsi{WB}puolue
 natsitervehdys	NOUN	natsi{WB}tervehdys
 natsitouhu	NOUN	natsi{WB}touhu
@@ -42645,6 +42832,7 @@ nelikanavainen	ADJ	neli{WB}kanavainen
 nelikanavajärjestelmä	NOUN	nelikanava{WB}järjestelmä
 nelikerroksinen	ADJ	neli{WB}kerroksinen
 nelikkomonninen	NOUN	nelikko{WB}monninen
+nelikopteri	NOUN	neli{WB}kopteri
 nelikulmainen	ADJ	neli{WB}kulmainen
 nelikulmio	NOUN	neli{WB}kulmio
 nelikymmenluku	NOUN	neli{WB}kymmenluku
@@ -42696,6 +42884,7 @@ neliulotteinen	ADJ	neli{WB}ulotteinen
 neliulotteisuus	NOUN	neli{WB}ulotteisuus
 nelivaljakko	NOUN	neli{WB}valjakko
 nelivartinen	ADJ	neli{WB}vartinen
+nelivarvaskuonokas	NOUN	neli{WB}varvas{WB}kuonokas
 neliveto	NOUN	neli{WB}veto
 nelivetoajoneuvo	NOUN	neliveto{WB}ajoneuvo
 nelivetoinen	ADJ	neli{WB}vetoinen
@@ -42791,6 +42980,7 @@ nenänalusta	NOUN	nenän{WB}alusta
 nenänielu	NOUN	nenä{WB}nielu
 nenänjuuri	NOUN	nenän{WB}juuri
 nenännipukka	NOUN	nenän{WB}nipukka
+nenänpuoleinen	ADJ	nenän{WB}puoleinen
 nenänpää	NOUN	nenän{WB}pää
 nenänselkä	NOUN	nenän{WB}selkä
 nenänsuojus	NOUN	nenän{WB}suojus
@@ -43111,6 +43301,7 @@ nikkeliseos	NOUN	nikkeli{WB}seos
 nikkeliteräs	NOUN	nikkeli{WB}teräs
 nikkeliuushopea	NOUN	nikkeli{WB}uushopea
 niklosamidi	NOUN	niklos{WB}amidi
+nikotiiniamidi	NOUN	nikotiini{WB}amidi
 nikotiinihappo	NOUN	nikotiini{WB}happo
 nikotiinilaastari	NOUN	nikotiini{WB}laastari
 nikotiinimyrkytys	NOUN	nikotiini{WB}myrkytys
@@ -43924,6 +44115,7 @@ nurmitennis	NOUN	nurmi{WB}tennis
 nurmitädyke	NOUN	nurmi{WB}tädyke
 nurmivihvilä	NOUN	nurmi{WB}vihvilä
 nurmiviljelys	NOUN	nurmi{WB}viljelys
+nutiluu	NOUN	nuti{WB}luu
 nutipäinen	ADJ	nuti{WB}päinen
 nutipää	NOUN	nuti{WB}pää
 nutriaturkki	NOUN	nutria{WB}turkki
@@ -44165,6 +44357,7 @@ näytteilleasettaja	NOUN	näytteille{WB}asettaja
 näytteillepanija	NOUN	näytteille{WB}panija
 näytteillepano	NOUN	näytteille{WB}pano
 näytteistystaajuus	NOUN	näytteistys{WB}taajuus
+näyttelijäkaarti	NOUN	näyttelijä{WB}kaarti
 näyttelijäkunta	NOUN	näyttelijä{WB}kunta
 näyttelijäseurue	NOUN	näyttelijä{WB}seurue
 näyttelijäsuoritus	NOUN	näyttelijä{WB}suoritus
@@ -44290,6 +44483,7 @@ ohikulkutie	NOUN	ohikulku{WB}tie
 ohilaukaus	NOUN	ohi{WB}laukaus
 ohilento	NOUN	ohi{WB}lento
 ohimarssi	NOUN	ohi{WB}marssi
+ohimenevä	ADJ	ohi{WB}menevä
 ohimennä	VERB	ohi{WB}mennä
 ohimeno	NOUN	ohi{WB}meno
 ohimoaivokuori	NOUN	ohimo{WB}aivokuori
@@ -44436,6 +44630,7 @@ ohrarieska	NOUN	ohra{WB}rieska
 ohraryyni	NOUN	ohra{WB}ryyni
 ohraryynipuuro	NOUN	ohra{WB}ryyni{WB}puuro
 ohrasuurimo	NOUN	ohra{WB}suurimo
+ohratärkkelys	NOUN	ohra{WB}tärkkelys
 ohrauute	NOUN	ohra{WB}uute
 ohravelli	NOUN	ohra{WB}velli
 ohravesi	NOUN	ohra{WB}vesi
@@ -45419,6 +45614,7 @@ osittaiskorrelaatio	NOUN	osittais{WB}korrelaatio
 osittaispaine	NOUN	osittais{WB}paine
 osittaisuudistus	NOUN	osittais{WB}uudistus
 osittaisvärisokea	NOUN	osittais{WB}värisokea
+osittelulaki	NOUN	osittelu{WB}laki
 oskilloskooppi	NOUN	oskillo{WB}skooppi
 osmankäämi	NOUN	osman{WB}käämi
 osoiteavaruus	NOUN	osoite{WB}avaruus
@@ -45807,6 +46003,7 @@ paineaistimus	NOUN	paine{WB}aistimus
 paineastia	NOUN	paine{WB}astia
 paineenalainen	ADJ	paineen{WB}alainen
 paineenalaisuus	NOUN	paineen{WB}alaisuus
+paineenkesto	NOUN	paineen{WB}kesto
 paineenkestävä	ADJ	paineen{WB}kestävä
 paineensäädin	NOUN	paineen{WB}säädin
 paineensäätö	NOUN	paineen{WB}säätö
@@ -47208,6 +47405,7 @@ parranajokone	NOUN	parran{WB}ajo{WB}kone
 parranajosaippua	NOUN	paran{WB}ajo{WB}saippua
 parrankasvu	NOUN	parran{WB}kasvu
 parransänki	NOUN	parran{WB}sänki
+parrasvalo	NOUN	parras{WB}valo
 parrasvalot	NOUN	parras{WB}valot
 parrunpätkä	NOUN	parrun{WB}pätkä
 parsakaali	NOUN	parsa{WB}kaali
@@ -47392,6 +47590,7 @@ patrilineaarinen	ADJ	patri{WB}lineaarinen
 patruunalaatikko	NOUN	patruuna{WB}laatikko
 patruunalipas	NOUN	patruuna{WB}lipas
 patruunapesä	NOUN	patruuna{WB}pesä
+patruunatasku	NOUN	patruuna{WB}tasku
 patruunatehdas	NOUN	patruuna{WB}tehdas
 patruunavyö	NOUN	patruuna{WB}vyö
 patsaantekijä	NOUN	patsaan{WB}tekijä
@@ -47617,6 +47816,7 @@ pelkotila	NOUN	pelko{WB}tila
 pelkurimainen	ADJ	pelkuri{WB}mainen
 pelkurimaisesti	ADV	pelkuri{WB}maisesti
 pellavahame	NOUN	pellava{WB}hame
+pellavaharja	NOUN	pellava{WB}harja
 pellavakangas	NOUN	pellava{WB}kangas
 pellavakasvit	NOUN	pellava{WB}kasvit
 pellavakehräämö	NOUN	pellava{WB}kehräämö
@@ -48046,6 +48246,7 @@ persikansävyinen	ADJ	persikan{WB}sävyinen
 persikanväri	NOUN	persikan{WB}väri
 persikanvärinen	ADJ	persikan{WB}värinen
 persikkaiho	NOUN	persikka{WB}iho
+persikkajogurtti	NOUN	persikka{WB}jogurtti
 persikkajäätelö	NOUN	persikka{WB}jäätelö
 persikkakastike	NOUN	persikka{WB}kastike
 persikkakirva	NOUN	persikka{WB}kirva
@@ -48292,6 +48493,7 @@ perusuusiutumisluku	NOUN	perus{WB}uusiutumis{WB}luku
 perusverenkuva	NOUN	perus{WB}verenkuva
 perusviiva	NOUN	perus{WB}viiva
 perusvoide	NOUN	perus{WB}voide
+perusvoima	NOUN	perus{WB}voima
 perusvuorovaikutus	NOUN	perus{WB}vuorovaikutus
 perusvuosi	NOUN	perus{WB}vuosi
 perusyhtymä	NOUN	perus{WB}yhtymä
@@ -48365,6 +48567,7 @@ peräsinlapa	NOUN	peräsin{WB}lapa
 peräsintanko	NOUN	peräsin{WB}tanko
 peräsinvarsi	NOUN	peräsin{WB}varsi
 perässähiihtäjä	NOUN	perässä{WB}hiihtäjä
+perässäpäin	ADV	perässä{WB}pää
 perässätulija	NOUN	perässä{WB}tulija
 peräsuoli	NOUN	perä{WB}suoli
 peräsuolilaskimo	NOUN	peräsuoli{WB}laskimo
@@ -48481,6 +48684,7 @@ pesäpalloilija	NOUN	pesä{WB}palloilija
 pesäpalloilu	NOUN	pesä{WB}palloilu
 pesäpallojoukkue	NOUN	pesä{WB}pallo{WB}joukkue
 pesäpallokenttä	NOUN	pesä{WB}pallo{WB}kenttä
+pesäpallokypärä	NOUN	pesä{WB}pallo{WB}kypärä
 pesäpallomaila	NOUN	pesä{WB}pallo{WB}maila
 pesäpallopeli	NOUN	pesä{WB}pallo{WB}peli
 pesäpallotuomari	NOUN	pesä{WB}pallo{WB}tuomari
@@ -49330,6 +49534,7 @@ pikosekunti	NOUN	piko{WB}sekunti
 pikoverkko	NOUN	piko{WB}verkko
 pikovoltti	NOUN	piko{WB}voltti
 pikowatti	NOUN	piko{WB}watti
+pikselivarjostin	NOUN	pikseli{WB}varjostin
 pilaesitys	NOUN	pila{WB}esitys
 pilahviriisi	NOUN	pilahvi{WB}riisi
 pilailuväline	NOUN	pilailu{WB}väline
@@ -49521,6 +49726,7 @@ pintasukeltaminen	NOUN	pinta{WB}sukeltaminen
 pintateitse	ADV	pinta{WB}teitse
 pintatieto	NOUN	pinta{WB}tieto
 pintavaahto	NOUN	pinta{WB}vaahto
+pintavastus	NOUN	pinta{WB}vastus
 pintaverisuoni	NOUN	pinta{WB}veri{WB}suoni
 pintavesi	NOUN	pinta{WB}vesi
 pintaviallinen	ADJ	pinta{WB}viallinen
@@ -50487,6 +50693,7 @@ poreamme	NOUN	pore{WB}amme
 porejuoma	NOUN	pore{WB}juoma
 porekylpy	NOUN	pore{WB}kylpy
 poretabletti	NOUN	pore{WB}tabletti
+porevesi	NOUN	pore{WB}vesi
 porinaryhmä	NOUN	porina{WB}ryhmä
 porkkanakemppi	NOUN	porkkana{WB}kemppi
 porkkanakärpänen	NOUN	porkkana{WB}kärpänen
@@ -50775,6 +50982,7 @@ potenssimenetelmä	NOUN	potenssi{WB}menetelmä
 potenssisarja	NOUN	potenssi{WB}sarja
 potentiaalienergia	NOUN	potentiaali{WB}energia
 potentiaaliero	NOUN	potentiaali{WB}ero
+potentiaaliteoria	NOUN	potentiaali{WB}teoria
 potilaanohjaus	NOUN	potilaan{WB}ohjaus
 potilasasiamies	NOUN	potilas{WB}asia{WB}mies
 potilasevakuointi	NOUN	potilas{WB}evakuointi
@@ -51447,6 +51655,7 @@ pukkinosturi	NOUN	pukki{WB}nosturi
 pukkipöytä	NOUN	pukki{WB}pöytä
 puksipuu	NOUN	puksi{WB}puu
 puksipuukasvi	NOUN	puksipuu{WB}kasvi
+puksipuukasvit	NOUN	puksi{WB}puu{WB}kasvi
 puksupuukasvi	NOUN	puksupuu{WB}kasvi
 pukuelokuva	NOUN	puku{WB}elo{WB}kuva
 pukuharjoitus	NOUN	puku{WB}harjoitus
@@ -52120,6 +52329,7 @@ puoluetuki	NOUN	puolue{WB}tuki
 puolueuskollisuus	NOUN	puolue{WB}uskollisuus
 puolueväri	NOUN	puolue{WB}väri
 puolukanpunainen	ADJ	puolukan{WB}punainen
+puolukanpunainen	NOUN	puolukan{WB}punainen
 puolukanvarpu	NOUN	puolukan{WB}varpu
 puolukkahillo	NOUN	puolukka{WB}hillo
 puolukkakiisseli	NOUN	puolukka{WB}kiisseli
@@ -52144,6 +52354,7 @@ puolustuskanta	NOUN	puolustus{WB}kanta
 puolustuskeino	NOUN	puolustus{WB}keino
 puolustusketju	NOUN	puolustus{WB}ketju
 puolustuskirjoitus	NOUN	puolustus{WB}kirjoitus
+puolustuskirkko	NOUN	puolustus{WB}kirkko
 puolustuskomitea	NOUN	puolustus{WB}komitea
 puolustuskyky	NOUN	puolustus{WB}kyky
 puolustuskykyinen	ADJ	puolustus{WB}kykyinen
@@ -52273,11 +52484,13 @@ purkinavain	NOUN	purkin{WB}avain
 purkkiruoka	NOUN	purkki{WB}ruoka
 purkulanka	NOUN	purku{WB}lanka
 purkuoja	NOUN	purku{WB}oja
+purkurauta	NOUN	purku{WB}rauta
 purkusuunnitelma	NOUN	purku{WB}suunnitelma
 purkutalo	NOUN	purku{WB}talo
 purkutavara	NOUN	purku{WB}tavara
 purkutuomio	NOUN	purku{WB}tuomio
 purkutyö	NOUN	purku{WB}työ
+purohopeatäplä	NOUN	puro{WB}hopea{WB}täplä
 purokerttuli	NOUN	puro{WB}kerttuli
 purokorento	NOUN	puro{WB}korento
 purolitukka	NOUN	puro{WB}litukka
@@ -53307,6 +53520,7 @@ päiväsokeus	NOUN	päivä{WB}sokeus
 päiväsähkö	NOUN	päivä{WB}sähkö
 päivätalletus	NOUN	päivä{WB}talletus
 päivätanssit	NOUN	päivä{WB}tanssit
+päivätorkut	NOUN	päivä{WB}torkku
 päivätyö	NOUN	päivä{WB}työ
 päivätyökeräys	NOUN	päivä{WB}työ{WB}keräys
 päivätyöläinen	NOUN	päivä{WB}työläinen
@@ -53423,6 +53637,7 @@ pääkirjoitus	NOUN	pää{WB}kirjoitus
 pääkohdittain	ADV	pää{WB}kohdittain
 pääkohdittainen	ADJ	pää{WB}kohdittainen
 pääkohta	NOUN	pää{WB}kohta
+pääkomponentti	NOUN	pää{WB}komponentti
 pääkonsulaatti	NOUN	pää{WB}konsulaatti
 pääkonsuli	NOUN	pää{WB}konsuli
 pääkonsulinvirasto	NOUN	pää{WB}konsulin{WB}virasto
@@ -53591,6 +53806,7 @@ päärynäjäätelö	NOUN	päärynä{WB}jäätelö
 päärynälihavuus	NOUN	päärynä{WB}lihavuus
 päärynämeloni	NOUN	päärynä{WB}meloni
 päärynänmuotoinen	ADJ	päärynän{WB}muotoinen
+päärynänpuolikas	NOUN	pääry{WB}än{WB}puolikas
 päärynäpallo	NOUN	päärynä{WB}pallo
 päärynäpuu	NOUN	päärynä{WB}puu
 päärynäsiideri	NOUN	päärynä{WB}siideri
@@ -54072,6 +54288,7 @@ radiojodi	NOUN	radio{WB}jodi
 radiojodikoe	NOUN	radiojodi{WB}koe
 radiojuontaja	NOUN	radio{WB}juontaja
 radiokeila	NOUN	radio{WB}keila
+radiokeli	NOUN	radio{WB}keli
 radiokemia	NOUN	radio{WB}kemia
 radiokemisti	NOUN	radio{WB}kemisti
 radiokeskustelu	NOUN	radio{WB}keskustelu
@@ -54248,6 +54465,7 @@ rahareikä	NOUN	raha{WB}reikä
 raharikas	ADJ	raha{WB}rikas
 raharuhtinas	NOUN	raha{WB}ruhtinas
 rahasampo	NOUN	raha{WB}sampo
+rahasto-osuus	NOUN	rahasto{WB}osuus
 rahastoanti	NOUN	rahasto{WB}anti
 rahastonhoitaja	NOUN	rahaston{WB}hoitaja
 rahastotili	NOUN	rahasto{WB}tili
@@ -54948,6 +55166,7 @@ rastasverkko	NOUN	rastas{WB}verkko
 rastatukka	NOUN	rasta{WB}tukka
 rasterigrafiikka	NOUN	rasteri{WB}grafiikka
 rasterikartta	NOUN	rasteri{WB}kartta
+rasterikuva	NOUN	rasteri{WB}kuva
 rasterilevy	NOUN	rasteri{WB}levy
 rasteripiste	NOUN	rasteri{WB}piste
 rasteritela	NOUN	rasteri{WB}tela
@@ -56873,6 +57092,7 @@ ruohonjuuri	NOUN	ruohon{WB}juuri
 ruohonjuuritaso	NOUN	ruohon{WB}juuri{WB}taso
 ruohonkorsi	NOUN	ruohon{WB}korsi
 ruohonleikkuri	NOUN	ruohon{WB}leikkuri
+ruohonleikkuu	NOUN	ruohon{WB}leikkuu
 ruohonleikkuukone	NOUN	ruohon{WB}leikkuu{WB}kone
 ruohonvihreä	ADJ	ruohon{WB}vihreä
 ruohopuu	NOUN	ruoho{WB}puu
@@ -57181,6 +57401,7 @@ ruttopesä	NOUN	rutto{WB}pesä
 ruttotauti	NOUN	rutto{WB}tauti
 ruttotautinen	ADJ	rutto{WB}tautinen
 ruttotäplä	NOUN	rutto{WB}täplä
+ruuanhaju	NOUN	ruuan{WB}haju
 ruuanlaittaja	NOUN	ruuan{WB}laittaja
 ruuanlaittotaito	NOUN	ruuanlaitto{WB}taito
 ruuansulatushäiriö	NOUN	ruoka{WB}sulatus{WB}häiriö
@@ -58172,12 +58393,14 @@ salonkikelpoisuus	NOUN	salonki{WB}kelpoisuus
 salonkitanssi	NOUN	salonki{WB}tanssi
 salottisipuli	NOUN	salotti{WB}sipuli
 salpietarihappo	NOUN	salpietari{WB}happo
+salpietarikeittämö	NOUN	salpietari{WB}keittämö
 salviamaruna	NOUN	salvia{WB}maruna
 salvumies	NOUN	salvu{WB}mies
 salvupässi	NOUN	salvu{WB}pässi
 salvutyö	NOUN	salvu{WB}työ
 samakantainen	ADJ	saman{WB}kantainen
 samalämpömääräinen	ADJ	sama{WB}lämpömääräinen
+samanaiheinen	ADJ	saman{WB}aiheinen
 samanaikaisopetus	NOUN	saman{WB}aikais{WB}opetus
 samanaikaistulkkaus	NOUN	samanaikais{WB}tulkkaus
 samanaikaistus	NOUN	sama{WB}aikaistus
@@ -58283,6 +58506,7 @@ sanmarinolainen	NOUN	san{WB}marinolainen
 sanoinkuvaamaton	ADJ	sanoin{WB}kuvaamaton
 sanojenpalvonta	NOUN	sanojen{WB}palvonta
 sanomakellot	NOUN	sanoma{WB}kello
+sanomalehdistö	NOUN	sanoma{WB}lehdistö
 sanomalehtiartikkeli	NOUN	sanomalehti{WB}artikkeli
 sanomalehtikolumnisti	NOUN	sanomalehti{WB}kolumnisti
 sanomalehtikriitikko	NOUN	sanomalehti{WB}kriitikko
@@ -59969,6 +60193,7 @@ sikiönlähdetys	NOUN	sikiön{WB}lähdetys
 sikiöntähystys	NOUN	sikiön{WB}tähystys
 sikiöoppi	NOUN	sikiö{WB}oppi
 sikiösolu	NOUN	sikiö{WB}solu
+sikiövaihe	NOUN	sikiö{WB}vaihe
 sikiövaurio	NOUN	sikiö{WB}vaurio
 sikolauma	NOUN	siko{WB}lauma
 sikolätti	NOUN	siko{WB}lätti
@@ -60398,6 +60623,7 @@ sinivalmuska	NOUN	sini{WB}valmuska
 sinivalvatti	NOUN	sini{WB}valvatti
 sinivatukka	NOUN	sini{WB}vatukka
 siniverinen	ADJ	sini{WB}verinen
+sinivihreä	ADJ	sini{WB}vihreä
 sinivihreä	NOUN	sini{WB}vihreä
 sinivihvilä	NOUN	sini{WB}vihvilä
 siniviiva	NOUN	sini{WB}viiva
@@ -60411,6 +60637,7 @@ siniääni	NOUN	sini{WB}ääni
 sinkilänaulain	NOUN	sinkilä{WB}naulain
 sinkiläpistooli	NOUN	sinkilä{WB}pistooli
 sinkinpuute	NOUN	sinkin{WB}puute
+sinkityslinja	NOUN	sinkitys{WB}linja
 sinkkausliitos	NOUN	sinkkaus{WB}liitos
 sinkkiasetaatti	NOUN	sinkki{WB}asetaatti
 sinkkiglukonaatti	NOUN	sinkki{WB}glukonaatti
@@ -61481,6 +61708,7 @@ sorapäällysteinen	ADJ	sora{WB}päällysteinen
 soratie	NOUN	sora{WB}tie
 soraääni	NOUN	sora{WB}ääni
 soraääninen	ADJ	sora{WB}ääninen
+sorbitaanitrioleaatti	NOUN	sorbi{WB}taani{WB}tri{WB}oleaatti
 soreavartaloinen	ADJ	sorea{WB}vartaloinen
 sorjavartaloinen	ADJ	sorja{WB}vartaloinen
 sorjavartinen	NOUN	sorja{WB}vartinen
@@ -61495,6 +61723,7 @@ sorkkaöljy	NOUN	sorkka{WB}öljy
 sormenjälki	NOUN	sormen{WB}jälki
 sormenjälkiasiantuntija	NOUN	sormenjälki{WB}asiantuntija
 sormenjälkikuvio	NOUN	sormen{WB}jälki{WB}kuvio
+sormenjälkitunnistus	NOUN	sormen{WB}jälki{WB}tunnistus
 sormenjälkitutkimus	NOUN	sormen{WB}jälki{WB}tutkimus
 sormenkynsi	NOUN	sormen{WB}kynsi
 sormenleveys	NOUN	sormen{WB}leveys
@@ -62515,6 +62744,7 @@ sukuylpeys	NOUN	suku{WB}ylpeys
 sukuylpeä	ADJ	suku{WB}ylpeä
 sulahitsaus	NOUN	sula{WB}hitsaus
 sulakeautomaatti	NOUN	sulake{WB}automaatti
+sulakerasia	NOUN	sulake{WB}rasia
 sulamiskuori	NOUN	sulamis{WB}kuori
 sulamislämpö	NOUN	sulamis{WB}lämpö
 sulamislämpötila	NOUN	sulamis{WB}lämpö{WB}tila
@@ -62976,6 +63206,7 @@ suomupeitteinen	ADJ	suomu{WB}peitteinen
 suomuselkäkutoja	NOUN	suomu{WB}selkä{WB}kutoja
 suomustusrauta	NOUN	suomustus{WB}rauta
 suomuurain	NOUN	suo{WB}muurain
+suomuvatsatikka	NOUN	suomu{WB}vatsa{WB}tikka
 suomyrtti	NOUN	suo{WB}myrtti
 suomyrttikasvi	NOUN	suomyrtti{WB}kasvi
 suomönkijä	NOUN	suo{WB}mönkijä
@@ -63203,6 +63434,7 @@ surujuhla	NOUN	suru{WB}juhla
 surukalastaja	NOUN	suru{WB}kalastaja
 surukasvoinen	ADJ	suru{WB}kasvoinen
 surukello	NOUN	suru{WB}kello
+surukirja	NOUN	suru{WB}kirja
 suruliputtaa	VERB	suru{WB}liputtaa
 suruliputus	NOUN	suru{WB}liputus
 surullisenkuuluisa	ADJ	surullisen{WB}kuuluisa
@@ -64060,6 +64292,7 @@ syöksytorvi	NOUN	syöksy{WB}torvi
 syöksyvene	NOUN	syöksy{WB}vene
 syöksyvirtaus	NOUN	syöksy{WB}virtaus
 syömishäiriö	NOUN	syömis{WB}häiriö
+syömishäiriöinen	ADJ	syömis{WB}häiriöinen
 syömähammas	NOUN	syömä{WB}hammas
 syömähimo	NOUN	syömä{WB}himo
 syömälakkolainen	NOUN	syömä{WB}lakkolainen
@@ -64449,6 +64682,7 @@ säkkipillisävelmä	NOUN	säkkipilli{WB}sävelmä
 säkkipimeys	NOUN	säkki{WB}pimeys
 säkkipimeä	ADJ	säkki{WB}pimeä
 säkkipuku	NOUN	säkki{WB}puku
+säkkitavara	NOUN	säkki{WB}tavara
 säkkituoli	NOUN	säkki{WB}tuoli
 säkäkorkeus	NOUN	säkä{WB}korkeus
 säleaita	NOUN	säle{WB}aita
@@ -64714,6 +64948,7 @@ taajuusvastekäyrä	NOUN	taajuusvaste{WB}käyrä
 taakkateline	NOUN	taakka{WB}teline
 taaksepäinmeno	NOUN	taakse{WB}päin{WB}meno
 taaksetaivutus	NOUN	taakse{WB}taivutus
+taaperoimetys	NOUN	taapero{WB}imetys
 taarapaino	NOUN	taara{WB}paino
 taatelileipä	NOUN	taateli{WB}leipä
 taateliluumu	NOUN	taateli{WB}luumu
@@ -64861,6 +65096,7 @@ taidevalokuvaus	NOUN	taide{WB}valo{WB}kuvaus
 taidevalu	NOUN	taide{WB}valu
 taidonnäyte	NOUN	taidon{WB}näyte
 taigakuovi	NOUN	taiga{WB}kuovi
+taigarautiainen	NOUN	taiga{WB}rautiainen
 taikaesine	NOUN	taika{WB}esine
 taikaisku	NOUN	taika{WB}isku
 taikajuoma	NOUN	taika{WB}juoma
@@ -64901,6 +65137,7 @@ tainnostila	NOUN	tainno{WB}stila
 tainnutuspistooli	NOUN	tainnutus{WB}pistooli
 taipumakulma	NOUN	taipuma{WB}kulma
 taistelijaluonne	NOUN	taistelija{WB}luonne
+taistelijapari	NOUN	taistelija{WB}pari
 taistelu-urheilu	NOUN	taistelu{WB}urheilu
 taisteluaine	NOUN	taistelu{WB}aine
 taisteluainesuojelu	NOUN	taistelu{WB}aine{WB}suojelu
@@ -65388,6 +65625,7 @@ talletustili	NOUN	talletus{WB}tili
 talletustodistus	NOUN	talletus{WB}todistus
 talletusvarasto	NOUN	talletus{WB}varasto
 talliajaja	NOUN	talli{WB}ajaja
+tallikaveri	NOUN	talli{WB}kaveri
 tallimestari	NOUN	talli{WB}mestari
 tallimääräys	NOUN	talli{WB}määräys
 tallipäitset	NOUN	talli{WB}päitset
@@ -65671,6 +65909,7 @@ tanssipartneri	NOUN	tanssi{WB}partneri
 tanssitaidoton	ADJ	tanssi{WB}taidoton
 tanssitaitoinen	ADJ	tanssi{WB}taitoinen
 tanssiteos	NOUN	tanssi{WB}teos
+tanssiterapia	NOUN	tanssi{WB}terapia
 tanssitunti	NOUN	tanssi{WB}tunti
 tanssityttö	NOUN	tanssi{WB}tyttö
 tanssiyhtye	NOUN	tanssi{WB}yhtye
@@ -66731,6 +66970,7 @@ temporaalirakenne	NOUN	temporaali{WB}rakenne
 temporoparietaalinen	ADJ	temporo{WB}parietaalinen
 temppeliherra	NOUN	temppeli{WB}herra
 temppelipuu	NOUN	temppeli{WB}puu
+temppeliritari	NOUN	temppeli{WB}ritari
 temppeliviikuna	NOUN	temppeli{WB}viikuna
 temppuleija	NOUN	temppu{WB}leija
 tempputyöllistäminen	NOUN	temppu{WB}työllistäminen
@@ -67536,9 +67776,11 @@ tievaaka	NOUN	tie{WB}vaaka
 tieverkko	NOUN	tie{WB}verkko
 tieyhteys	NOUN	tie{WB}yhteys
 tiheikkölaulaja	NOUN	tiheikkö{WB}laulaja
+tiheikkötimali	NOUN	tiheikkö{WB}timali
 tiheysgradientti	NOUN	tiheys{WB}gradientti
 tiheysmittari	NOUN	tiheys{WB}mittari
 tiheähampainen	ADJ	tiheä{WB}hampainen
+tiheäkarvainen	ADJ	tiheä{WB}karvainen
 tiheäkasvuinen	ADJ	tiheä{WB}kasvuinen
 tiheänukkainen	ADJ	tiheä{WB}nukkainen
 tiheäoksainen	ADJ	tiheä{WB}oksainen
@@ -68412,6 +68654,7 @@ totutusajo	NOUN	totutus{WB}ajo
 totuudenmukainen	ADJ	totuuden{WB}mukainen
 totuudenmukaisesti	ADV	totuuden{WB}mukaisesti
 totuudenmukaisuus	NOUN	totuuden{WB}mukaisuus
+totuudenpuhuja	NOUN	totuuden{WB}puhuja
 totuudenrakkaus	NOUN	totuuden{WB}rakkaus
 totuudenvastainen	ADJ	totuuden{WB}vastainen
 totuusarvo	NOUN	totuus{WB}arvo
@@ -68557,6 +68800,7 @@ trisulfaatti	NOUN	tri{WB}sulfaatti
 trisyklinen	ADJ	tri{WB}syklinen
 tritolyylifosfaatti	NOUN	tri{WB}to{WB}lyyli{WB}fosfaatti
 tritonus	NOUN	tri{WB}tonus
+triviatieto	NOUN	trivia{WB}tieto
 trofiataso	NOUN	trofia{WB}taso
 trolleybussi	NOUN	trolley{WB}bussi
 tromboembolia	NOUN	trombo{WB}embolia
@@ -69067,7 +69311,9 @@ tummakarvainen	ADJ	tumma{WB}karvainen
 tummakehrääjä	NOUN	tumma{WB}kehrääjä
 tummakulmainen	ADJ	tumma{WB}kulmainen
 tummaleipä	NOUN	tumma{WB}leipä
+tummameriliitäjä	NOUN	tumma{WB}meri{WB}liitäjä
 tummanharmaa	ADJ	tumman{WB}harmaa
+tummanokkahiiri	NOUN	tumma{WB}nokka{WB}hiiri
 tummanpuhuva	NOUN	tumman{WB}puhuva
 tummanpunainen	ADJ	tumman{WB}punainen
 tummanpunainen	NOUN	tumman{WB}punainen
@@ -69144,6 +69390,7 @@ tunnerekisteri	NOUN	tunne{WB}rekisteri
 tunneside	NOUN	tunne{WB}side
 tunnesisältö	NOUN	tunne{WB}sisältö
 tunnesuhde	NOUN	tunne{WB}suhde
+tunnetaito	NOUN	tunne{WB}taito
 tunnetila	NOUN	tunne{WB}tila
 tunnevaltainen	ADJ	tunne{WB}valtainen
 tunnevamma	NOUN	tunne{WB}vamma
@@ -70234,6 +70481,7 @@ tyyppiarvo	NOUN	tyyppi{WB}arvo
 tyyppihyväksyä	VERB	tyyppi{WB}hyväksyä
 tyyppikatsastaa	VERB	tyyppi{WB}katsastaa
 tyyppikatsastus	NOUN	tyyppi{WB}katsastus
+tyyppilaji	NOUN	tyyppi{WB}laji
 tyyppimuunnos	NOUN	tyyppi{WB}muunnos
 tyyppioppi	NOUN	tyyppi{WB}oppi
 tyyssija	NOUN	tyys{WB}sija
@@ -70258,6 +70506,7 @@ työhönottaja	NOUN	työhön{WB}ottaja
 työhönotto	NOUN	työhön{WB}otto
 työhönottohaastattelu	NOUN	työhönotto{WB}haastattelu
 työhönottokielto	NOUN	työhönotto{WB}kielto
+työhönpaluuhaastattelu	NOUN	työhönpaluu{WB}haastattelu
 työhöntulo	NOUN	työhön{WB}tulo
 työhönvalmennus	NOUN	työhön{WB}valmennus
 työjalkine	NOUN	työ{WB}jalkine
@@ -70707,6 +70956,7 @@ täryontelo	NOUN	täry{WB}ontelo
 täryseula	NOUN	täry{WB}seula
 täryäänne	NOUN	täry{WB}äänne
 täti-ihminen	NOUN	täti-ihminen
+tätienergia	NOUN	täti{WB}energia
 tätimalli	NOUN	täti{WB}malli
 täydennyserä	NOUN	täydennys{WB}erä
 täydennysinventointi	NOUN	täydennys{WB}inventointi
@@ -70778,6 +71028,7 @@ täysivoimainen	ADJ	täysi{WB}voimainen
 täysivoimaisesti	ADV	täysi{WB}voimaisesti
 täysmaitojauhe	NOUN	täysmaito{WB}jauhe
 täysperävaunuyhdistelmä	NOUN	täys{WB}perä{WB}vaunu{WB}yhdistelmä
+täyspäiväisesti	ADV	täys{WB}päiväisesti
 täystyöllistää	VERB	täys{WB}työllistää
 täysveli	NOUN	täys{WB}veli
 täyteaine	NOUN	täyte{WB}aine
@@ -71034,6 +71285,7 @@ ulkoasiainvaliokunta	NOUN	ulko{WB}asiain{WB}valio{WB}kunta
 ulkoasiat	NOUN	ulko{WB}asiat
 ulkoasu	NOUN	ulko{WB}asu
 ulkoavaruus	NOUN	ulko{WB}avaruus
+ulkoeronto	NOUN	ulko{WB}eronto
 ulkoeteinen	NOUN	ulko{WB}eteinen
 ulkoeurooppalainen	ADJ	ulko{WB}eurooppalainen
 ulkofile	NOUN	ulko{WB}file
@@ -71718,6 +71970,7 @@ utuvihme	NOUN	utu{WB}vihme
 utuviiva	NOUN	utu{WB}viiva
 utuvyö	NOUN	utu{WB}vyö
 uudelleenasutus	NOUN	uudelleen{WB}asutus
+uudelleenjärjestely	NOUN	uudelleen{WB}järjestely
 uudelleenkirjoittaminen	NOUN	uudelleen{WB}kirjoittaminen
 uudelleenkäsittely	NOUN	uudelleen{WB}käsittely
 uudelleenkäynnistys	NOUN	uudelleen{WB}käynnistys
@@ -71727,6 +71980,7 @@ uudelleenmääräys	NOUN	uudelleen{WB}määräys
 uudelleenorganisoiminen	NOUN	uudelleen{WB}organisoiminen
 uudelleenpainos	NOUN	uudelleen{WB}painos
 uudelleenrakentaminen	NOUN	uudelleen{WB}rakentaminen
+uudelleensuunnittelu	NOUN	uudelleen{WB}suunnittelu
 uudelleensynty	NOUN	uudelleen{WB}synty
 uudelleensyntymä	NOUN	uudelleen{WB}syntymä
 uudelleentilaus	NOUN	uudelleen{WB}tilaus
@@ -72368,6 +72622,7 @@ vaihtotase	NOUN	vaihto{WB}tase
 vaihtotavara	NOUN	vaihto{WB}tavara
 vaihtotori	NOUN	vaihto{WB}tori
 vaihtovaate	NOUN	vaihto{WB}vaate
+vaihtovalmennus	NOUN	vaihto{WB}valmennus
 vaihtovelkakirja	NOUN	vaihto{WB}velka{WB}kirja
 vaihtovelkakirjalaina	NOUN	vaihto{WB}velka{WB}kirja{WB}laina
 vaihtovirta	NOUN	vaihto{WB}virta
@@ -73082,6 +73337,7 @@ valokaapeli	NOUN	valo{WB}kaapeli
 valokaari	NOUN	valo{WB}kaari
 valokaiverrus	NOUN	valo{WB}kaiverrus
 valokala	NOUN	valo{WB}kala
+valokate	NOUN	valo{WB}kate
 valokatkaisin	NOUN	valo{WB}katkaisin
 valokehä	NOUN	valo{WB}kehä
 valokeila	NOUN	valo{WB}keila
@@ -73417,6 +73673,7 @@ valumatuuli	NOUN	valuma{WB}tuuli
 valumavesi	NOUN	valuma{WB}vesi
 valumetalli	NOUN	valu{WB}metalli
 valumuotti	NOUN	valu{WB}muotti
+valunauha	NOUN	valu{WB}nauha
 valurauta	NOUN	valu{WB}rauta
 valurautainen	ADJ	valu{WB}rautainen
 valurautapata	NOUN	valu{WB}rauta{WB}pata
@@ -73425,6 +73682,7 @@ valusavi	NOUN	valu{WB}savi
 valuteräs	NOUN	valu{WB}teräs
 valutuote	NOUN	valu{WB}tuote
 valutäyte	NOUN	valu{WB}täyte
+valuutansiirtovero	NOUN	valuutan{WB}siirto{WB}vero
 valuutansäännöstely	NOUN	valuutan{WB}säännöstely
 valuutanvaihto	NOUN	valuutta{WB}vaihto
 valuutta-automaatti	NOUN	valuutta-automaatti
@@ -73902,6 +74160,7 @@ variksenpelätti	NOUN	variksen{WB}pelätti
 variksenpesä	NOUN	variksen{WB}pesä
 variksenpoika	NOUN	variksen{WB}poika
 variksenpoikanen	NOUN	variksen{WB}poikanen
+varilimppu	NOUN	vari{WB}limppu
 varislintu	NOUN	varis{WB}lintu
 varislisäke	NOUN	varis{WB}lisäke
 varistori	NOUN	varis{WB}tori
@@ -73931,6 +74190,7 @@ varjorikko	NOUN	varjo{WB}rikko
 varjostajahaikara	NOUN	varjostaja{WB}haikara
 varjostinkuusi	NOUN	varjostin{WB}kuusi
 varjostinkuusikasvi	NOUN	varjostinkuusi{WB}kasvi
+varjotalous	NOUN	varjo{WB}talous
 varjoteatteri	NOUN	varjo{WB}teatteri
 varjoyrtti	NOUN	varjo{WB}yrtti
 varkausjuttu	NOUN	varkaus{WB}juttu
@@ -74516,6 +74776,7 @@ vaunukaappi	NOUN	vaunu{WB}kaappi
 vaunukilpailu	NOUN	vaunu{WB}kilpailu
 vaunumestari	NOUN	vaunu{WB}mestari
 vaunumies	NOUN	vaunu{WB}mies
+vaununlasti	NOUN	vaunun{WB}lasti
 vaununosasto	NOUN	vaunun{WB}osasto
 vaununpalvelija	NOUN	vaunu{WB}palvelija
 vaunuosasto	NOUN	vaunu{WB}osasto
@@ -74537,6 +74798,7 @@ vauvansänky	NOUN	vauvan{WB}sänky
 vauvantalkki	NOUN	vauvan{WB}talkki
 vauvanvaate	NOUN	vauvan{WB}vaate
 vauvanvaunut	NOUN	vauvan{WB}vaunut
+vauvarasva	NOUN	vauva{WB}rasva
 vauvarokko	NOUN	vauva{WB}rokko
 vauvasaippua	NOUN	vauva{WB}saippua
 vauvasampoo	NOUN	vauva{WB}sampoo
@@ -75345,6 +75607,7 @@ vesikoira	NOUN	vesi{WB}koira
 vesikontiaiset	NOUN	vesi{WB}kontiaiset
 vesikouru	NOUN	vesi{WB}kouru
 vesikrassi	NOUN	vesi{WB}krassi
+vesikuljetus	NOUN	vesi{WB}kuljetus
 vesikulkuneuvo	NOUN	vesi{WB}kulku{WB}neuvo
 vesikuolio	NOUN	vesi{WB}kuolio
 vesikuoppa	NOUN	vesi{WB}kuoppa
@@ -75686,8 +75949,10 @@ vieraskielisyys	NOUN	vieras{WB}kielisyys
 vieraskorea	ADJ	vieras{WB}korea
 vieraskutsut	NOUN	vieras{WB}kutsut
 vieraslajisiirre	NOUN	vieraslaji{WB}siirre
+vieraslista	NOUN	vieras{WB}lista
 vieraspeli	NOUN	vieras{WB}peli
 vierassana	NOUN	vieras{WB}sana
+vierastaistelija	NOUN	vieras{WB}taistelija
 vierastyöläinen	NOUN	vieras{WB}työläinen
 vierastyövoima	NOUN	vieras{WB}työ{WB}voima
 vierasvenesatama	NOUN	vieras{WB}vene{WB}satama
@@ -75705,6 +75970,7 @@ viestintäjärjestelmä	NOUN	viestintä{WB}järjestelmä
 viestintäkasvatus	NOUN	viestintä{WB}kasvatus
 viestintälaitteisto	NOUN	viestintä{WB}laitteisto
 viestintämarkkinat	NOUN	viestintä{WB}markkinat
+viestintäpäällikkö	NOUN	viestintä{WB}päällikkö
 viestintäsalaisuus	NOUN	viestintä{WB}salaisuus
 viestintäteknologia	NOUN	viestintä{WB}teknologia
 viestintätutkimus	NOUN	viestintä{WB}tutkimus
@@ -75995,6 +76261,7 @@ viirupöllö	NOUN	viiru{WB}pöllö
 viirusilmä	NOUN	viiru{WB}silmä
 viirusilmäinen	ADJ	viiru{WB}silmäinen
 viiruvatsakipuaja	NOUN	viiru{WB}vatsa{WB}kipuaja
+viiruvihernappaaja	NOUN	viiru{WB}viher{WB}nappaaja
 viisaudenhammas	NOUN	viisauden{WB}hammas
 viisiatominen	NOUN	viisi{WB}atominen
 viisijakoinen	ADJ	viisi{WB}jakoinen
@@ -77793,6 +78060,7 @@ värikynä	NOUN	väri{WB}kynä
 värilaatikko	NOUN	väri{WB}laatikko
 värilanka	NOUN	väri{WB}lanka
 värilasertulostin	NOUN	väri{WB}laser{WB}tulostin
+värilasi	NOUN	väri{WB}lasi
 värileikki	NOUN	väri{WB}leikki
 väriliite	NOUN	väri{WB}liite
 väriliitu	NOUN	väri{WB}liitu
@@ -77943,6 +78211,7 @@ wattitunti	NOUN	watti{WB}tunti
 wc-allas	NOUN	wc-allas
 web-osoite	NOUN	web{WB}osoite
 webbilogi	NOUN	webbi{WB}logi
+wicca-liike	NOUN	wicca-liike
 wienervalssi	NOUN	wiener{WB}valssi
 wieninleike	NOUN	wienin{WB}leike
 wokkipannu	NOUN	wokki{WB}pannu
@@ -78070,6 +78339,7 @@ yhdeksändekiljoonaa	NUM	yhdeksän{WB}dekiljoonaa
 yhdeksänkahdeksatta	NUM	yhdeksän{WB}kahdeksatta
 yhdeksänkertaistaa	VERB	yhdeksän{WB}kertaistaa
 yhdeksänkvintiljoonaa	NUM	yhdeksän{WB}kvintiljoonaa
+yhdeksänkymmenvuotias	ADJ	yhdeksän{WB}kymmen{WB}vuotias
 yhdeksänkymppinen	NOUN	yhdeksän{WB}kymppinen
 yhdeksänlainen	ADJ	yhdeksän{WB}lainen
 yhdeksänluokkainen	ADJ	yhdeksän{WB}luokkainen
@@ -78105,6 +78375,7 @@ yhdistelmälinssi	NOUN	yhdistelmä{WB}linssi
 yhdistelmälukko	NOUN	yhdistelmä{WB}lukko
 yhdistelmälääkehoito	NOUN	yhdistelmä{WB}lääkehoito
 yhdistelmäpuku	NOUN	yhdistelmä{WB}puku
+yhdistelmäruutu	NOUN	yhdistelmä{WB}ruutu
 yhdistelmäsana	NOUN	yhdistelmä{WB}sana
 yhdistelmätakki	NOUN	yhdistelmä{WB}takki
 yhdistelmävakuutus	NOUN	yhdistelmä{WB}vakuutus
@@ -78348,6 +78619,7 @@ yhtäkkinen	ADJ	yht{WB}äkkinen
 yhtäläissiipinen	NOUN	yhtäläis{WB}siipinen
 yhtäläisyysmerkki	NOUN	yhtäläisyys{WB}merkki
 yhtälöryhmä	NOUN	yhtälö{WB}ryhmä
+yhtämielinen	ADJ	yhtä{WB}mielinen
 yhtämittainen	ADJ	yhtä{WB}mittainen
 yhtäpitävä	ADJ	yhtä{WB}pitävä
 yhtäpitäväinen	ADJ	yhtä{WB}pitäväinen
@@ -78415,6 +78687,7 @@ yksinhuoltajaisä	NOUN	yksin{WB}huoltaja{WB}isä
 yksinhuoltajaperhe	NOUN	yksinhuoltaja{WB}perhe
 yksinhuoltajaäiti	NOUN	yksinhuoltaja{WB}äiti
 yksinkertaistaa	VERB	yksin{WB}kertaistaa
+yksinkertaistua	VERB	yksin{WB}kertaistua
 yksinkertaistunut	ADJ	yksin{WB}kertaistunut
 yksinmyyjä	NOUN	yksin{WB}myyjä
 yksinmyyntioikeus	NOUN	yksinmyynti{WB}oikeus
@@ -78427,6 +78700,7 @@ yksinvaltainen	ADJ	yksin{WB}valtainen
 yksinäisselli	NOUN	yksinäis{WB}selli
 yksinäistalo	NOUN	yksinäis{WB}talo
 yksinäistalous	NOUN	yksinäis{WB}talous
+yksiosaisuus	NOUN	yksi{WB}osaisuus
 yksipaikkainen	ADJ	yksi{WB}paikkainen
 yksipuolistaa	VERB	yksi{WB}puolistaa
 yksipyöräinen	NOUN	yksi{WB}pyöräinen
@@ -79142,6 +79416,7 @@ ylätukivarsi	NOUN	ylä{WB}tuki{WB}varsi
 ylätuuli	NOUN	ylä{WB}tuuli
 ylätyyli	NOUN	ylä{WB}tyyli
 ylätyylinen	ADJ	ylä{WB}tyylinen
+ylävartalo	NOUN	ylä{WB}vartalo
 ylävatsa	NOUN	ylä{WB}vatsa
 yläviisto	ADJ	ylä{WB}viisto
 yläviistoon	ADV	ylä{WB}viistoon
@@ -79570,6 +79845,7 @@ zymogeeni	NOUN	zymo{XB}geeni
 älyperäisyys	NOUN	äly{WB}peräisyys
 älypää	NOUN	äly{WB}pää
 älyvapaa	NOUN	äly{WB}vapaa
+ämmäinlehti	NOUN	ämmä{WB}lehti
 ämmänlänget	NOUN	ämmän{WB}länget
 ämmänsolmu	NOUN	ämmän{WB}solmu
 ämpäriruma	ADJ	ämpäri{WB}ruma
@@ -79872,11 +80148,13 @@ zymogeeni	NOUN	zymo{XB}geeni
 öljymarja	NOUN	öljy{WB}marja
 öljymittari	NOUN	öljy{WB}mittari
 öljynetsintä	NOUN	öljyn{WB}etsintä
+öljynhinta	NOUN	öljy{WB}hinta
 öljynjalostamo	NOUN	öljyn{WB}jalostamo
 öljynjalostus	NOUN	öljyn{WB}jalostus
 öljynjalostusteollisuus	NOUN	öljyn{WB}jalostus{WB}teollisuus
 öljynkeräin	NOUN	öljyn{WB}keräin
 öljynkeräysalus	NOUN	öljyn{WB}keräys{WB}alus
+öljynkuljetus	NOUN	öljy{WB}kuljetus
 öljynkulutus	NOUN	öljyn{WB}kulutus
 öljynpaine	NOUN	öljyn{WB}paine
 öljynpainemittari	NOUN	öljyn{WB}paine{WB}mittari
