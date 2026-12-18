@@ -31,6 +31,8 @@ def main():
     his = pyhfst.HfstInputStream(args.analyser) if args.analyser else None
     analyser = his.read() if his else None
     i = 0
+    if args.verbose:
+        print("Reading lexemes...")
     with open(args.lexemes, "r", encoding="utf-8") as lexemes_file:
         tsvreader = csv.DictReader(lexemes_file, delimiter="\t")
         for tsv_parts in tsvreader:
@@ -43,6 +45,8 @@ def main():
     i = 0
     boundaries = []
     boundkeys = set()
+    if args.verbose:
+        print("Reading boundaries...")
     with open(args.boundary, "r", encoding="utf-8") as boundary_file:
         tsvreader = csv.DictReader(boundary_file, delimiter="\t")
         for tsv_parts in tsvreader:
@@ -50,7 +54,7 @@ def main():
             if args.verbose:
                 if i % 1000 == 0:
                     print(f"Processed {i} boundaries...")
-            lexkey = f"{tsv_parts['lemma']}\t{tsv_parts['homonym']}"
+            lexkey = f"{tsv_parts["lemma"]}\t{tsv_parts["homonym"]}"
             if lexkey not in lexemes:
                 print(f"Warning: Lexeme '{lexkey}' in boundary file not found in lexemes dataset.")
             boundkeys.add(lexkey)
@@ -60,55 +64,82 @@ def main():
             lexeme["boundaries"] = tsv_parts["boundaries"]
             boundaries.append(lexeme)
     j = 0
+    doables = set()
+    if args.verbose:
+        print("pre-checkup to find doable entries...")
     for lexkey in lexemes:
         j += 1
+        if args.verbose:
+            if j % 1000 == 0:
+                print(f"checked {j} entries")
         if lexkey in boundkeys:
             if args.verbose:
                 print(f"Lexeme '{lexkey}' already has boundaries, skipping...")
             continue
-        else:
-            print(f"completion: {j}/{len(lexemes)}")
-            lexeme = {}
-            lexeme["lemma"], lexeme["homonym"] = lexkey.split("\t")
-            analyses = analyser.lookup(lexeme["lemma"]) if analyser else []
-            hyps = 0
-            if not analyses:
-                print(f"Warning: No analyses found for lexeme '{lexeme}'.")
-            for i, analysis in enumerate(analyses):
-                if "BOUNDARY" in analysis[0]:
-                    hyps += 1
-                    word_ids = re.findall(r"\[WORD_ID=([^\]]+)\]",
-                                          analysis[0])
-                    boundstring = "|".join(word_ids)
-                    print(f"{i} Lemma: {lexeme["lemma"]}, "
-                          f"Analysis: {boundstring}")
-                else:
-                    print(f"{i} Lemma: {lexeme["lemma"]}, "
-                          "(no boundary found)")
-            if hyps == 0:
-                print("Found no boundary hypotheses and skipping")
-                continue
-            solution = input("Enter the boundaries for this lexeme "
-                             f"{range(len(analyses))}: ")
-            if solution.isdigit() and int(solution) in range(len(analyses)):
-                boundaryanals = analyses[int(solution)][0]
-                word_ids = re.findall(r"\[WORD_ID=([^\]]+)\]", boundaryanals)
-                if "PROPN" in lexeme["homonym"]:
-                    boundstring = "-".join(word_ids)
-                else:
-                    boundstring = "{WB}".join(word_ids)
-                lexeme["boundaries"] = boundstring
-                print(f"Adding {boundstring} for {lexeme["lemma"]} "
-                      f"{lexeme["homonym"]}")
-            elif solution.strip() == "":
-                continue
-            elif solution == "q":
-                print("skipping res anad writing")
+        lemma = lexkey.split("\t")[0]
+        analyses = analyser.lookup(lemma)
+        for analysis in analyses:
+            if "BOUNDARY" in analysis[0]:
+                doables.add(lexkey)
                 break
+    j = 0
+    for lexkey in doables:
+        j += 1
+        print(f"completion: {j}/{len(doables)}")
+        lexeme = {}
+        lexeme["lemma"], lexeme["homonym"] = lexkey.split("\t")
+        analyses = analyser.lookup(lexeme["lemma"]) if analyser else []
+        hyps = 0
+        if not analyses:
+            print(f"Warning: No analyses found for lexeme '{lexeme}'.")
+        for i, analysis in enumerate(analyses):
+            if "BOUNDARY" in analysis[0]:
+                hyps += 1
+                word_ids = re.findall(r"\[WORD_ID=([^\]]+)\]",
+                                      analysis[0])
+                boundstring = "|".join(word_ids)
+                print(f"{i} Lemma: {lexeme["lemma"]}, "
+                      f"Analysis: {boundstring}")
             else:
-                print(f"Invalid input {solution}, skipping this lexeme.")
-                continue
-            boundaries.append(lexeme)
+                print(f"{i} Lemma: {lexeme["lemma"]}, "
+                      "(no boundary found)")
+        if hyps == 0:
+            print("Found no boundary hypotheses and skipping")
+            continue
+        solution = input("Enter the boundaries for this lexeme "
+                         f"in {range(len(analyses))} (enter = 0): ")
+        if solution.strip() == "":
+            solution = "0"
+        if solution.isdigit() and int(solution) in range(len(analyses)):
+            boundaryanals = analyses[int(solution)][0]
+            word_ids = re.findall(r"\[WORD_ID=([^\]]+)\]", boundaryanals)
+            if "PROPN" in lexeme["homonym"]:
+                boundstring = "-".join(word_ids)
+            else:
+                boundstring = "{WB}".join(word_ids)
+            boundstring = boundstring.replace("--", "-")
+            boundstring = boundstring.replace("-{WB}", "{WB}")
+            boundstring = boundstring.replace("{WB}-", "{WB}")
+            print(f"selected {boundstring}")
+            if "nen{WB}" in boundstring:
+                suggestion = boundstring.replace("nen{WB}", "s{WB}")
+                answer = input("Use " + suggestion + " instead? "
+                               "(enter to take) ")
+                if answer.strip() == "":
+                    boundstring = suggestion
+            extras = input("is " + boundstring + " ok? (enter to ok) ")
+            if extras.strip() != "":
+                boundstring = boundstring + "__XXX " + extras
+            lexeme["boundaries"] = boundstring
+            print(f"Adding {boundstring} for {lexeme["lemma"]} "
+                  f"{lexeme["homonym"]}")
+        elif solution == "q":
+            print("skipping res anad writing")
+            break
+        else:
+            print(f"Invalid input {solution}, skipping this lexeme.")
+            continue
+        boundaries.append(lexeme)
     with open(args.output, "w", encoding="utf-8") as output_file:
         tsvwriter = csv.DictWriter(output_file, fieldnames=["lemma", "homonym",
                                                             "boundaries"],
