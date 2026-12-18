@@ -14,7 +14,8 @@ TESTS+=tokenisation-test.bash \
 	  conllu-fi-tdt-ud-test.bash \
 	  conllu-fi-ftb-ud-test.sh \
 	  vislcg-fi-ud-test.sh \
-	  finer-test.bash
+	  finer-test.bash \
+	  lemma-test.bash
 XFAIL_TESTS=
 if WANT_BIG_TESTS
 TESTS+=coverages-all-slow.bash \

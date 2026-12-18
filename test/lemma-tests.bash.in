@@ -1,0 +1,19 @@
+#!/bin/bash
+if test -z "$srcdir" ; then
+    echo use make check or srcdir=.
+    exit 1
+fi
+analyser="$topbuilddir/src/generated/omorfi.describe.hfst"
+lexemes="$topsrcdir/src/lexemes.tsv"
+if ! test -r "$analyser" ; then
+    echo missing $analyser
+    exit 77
+fi
+if ! test -r "$lexemes" ; then
+    echo missing $lexemes
+    exit 77
+fi
+if ! @PYTHON@ "$srcdir/lemma-test.py" -l "$lexemes" -a "$analyser" ; then
+    echo some lemmas are not analysed as word ids
+    exit 1
+fi
