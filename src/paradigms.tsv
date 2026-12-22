@@ -191,7 +191,7 @@ NOUN_51hienosokeri	NOUN	NOUN	51	None	False	weaken	back	None	None	False	False	hie
 NOUN_51isojako	NOUN	NOUN	51	None	False	weaken	back	None	None	False	False	isojako	jako
 NOUN_51isokoskelo	NOUN	NOUN	51	None	False	weaken	back	None	None	False	False	isokoskelo	koskelo
 NOUN_51isokuovi	NOUN	NOUN	51	None	False	weaken	back	None	None	False	False	isokuovi	kuovi
-NOUN_51isokäpylintu	NOUN	NOUN	51	None	False	weaken	back	None	None	False	False	isokäpylintu	käpylintu
+NOUN_51isokäpylintu	NOUN	NOUN	51	None	False	weaken	back	None	None	False	False	isokäpylintu	käpy{WB}lintu
 NOUN_51isolepinkäinen	NOUN	NOUN	51	None	False	weaken	front	None	None	False	False	isolepinkäinen	lepinkäinen
 NOUN_51isolokki	NOUN	NOUN	51	None	False	weaken	back	None	None	False	False	isolokki	lokki
 NOUN_51isomaksaruoho	NOUN	NOUN	51	None	False	weaken	back	None	None	False	False	isomaksaruoho	maksaruoho
@@ -209,7 +209,7 @@ NOUN_51isoveli	NOUN	NOUN	51	None	False	weaken	back	None	None	False	False	isoveli
 NOUN_51isoviha	NOUN	NOUN	51	None	False	weaken	back	None	None	False	False	isoviha	viha
 NOUN_51karkearehu	NOUN	NOUN	51	None	False	weaken	back	None	None	False	False	karkearehu	arehu
 NOUN_51kevytsarja	NOUN	NOUN	51	None	False	weaken	back	None	None	False	False	kevytsarja	tsarja
-NOUN_51kirjavapillike	NOUN	NOUN	51	None	False	weaken	back	None	None	False	False	kirjavapillike	apillike
+NOUN_51kirjavapillike	NOUN	NOUN	51	None	False	weaken	back	None	None	False	False	kirjavapillike	a{WB}pillike
 NOUN_51kuivakakku	NOUN	NOUN	51	None	False	weaken	back	None	None	False	False	kuivakakku	akakku
 NOUN_51kuivakukka	NOUN	NOUN	51	None	False	weaken	back	None	None	False	False	kuivakukka	a{WB}kukka
 NOUN_51kuivamuona	NOUN	NOUN	51	None	False	weaken	back	None	None	False	False	kuivamuona	amuona
@@ -223,12 +223,12 @@ NOUN_51lämminvarasto	NOUN	NOUN	51	None	False	weaken	back	None	None	False	False	
 NOUN_51lämminvaunu	NOUN	NOUN	51	None	False	weaken	back	None	None	False	False	lämminvaunu	min{WB}vaunu
 NOUN_51matalameri	NOUN	NOUN	51	None	False	weaken	back	None	None	False	False	matalameri	ameri
 NOUN_51mustaherukka	NOUN	NOUN	51	None	False	weaken	back	None	None	False	False	mustaherukka	aherukka
-NOUN_51mustaleipä	NOUN	NOUN	51	None	False	weaken	front	None	None	False	False	mustaleipä	aleipä
+NOUN_51mustaleipä	NOUN	NOUN	51	None	False	weaken	front	None	None	False	False	mustaleipä	a{WB}leipä
 NOUN_51mustaleski	NOUN	NOUN	51	None	False	weaken	back	None	None	False	False	mustaleski	aleski
 NOUN_51mustalintu	NOUN	NOUN	51	None	False	weaken	back	None	None	False	False	mustalintu	alintu
 NOUN_51mustamaija	NOUN	NOUN	51	None	False	weaken	back	None	None	False	False	mustamaija	amaija
 NOUN_51mustamakkara	NOUN	NOUN	51	None	False	weaken	back	None	None	False	False	mustamakkara	a{WB}makkara
-NOUN_51mustamies	NOUN	NOUN	51	None	False	weaken	back	None	None	False	False	mustamies	amies
+NOUN_51mustamies	NOUN	NOUN	51	None	False	weaken	back	None	None	False	False	mustamies	a{WB}mies
 NOUN_51mustamulta	NOUN	NOUN	51	None	False	weaken	back	None	None	False	False	mustamulta	amulta
 NOUN_51mustapekka	NOUN	NOUN	51	None	False	weaken	back	None	None	False	False	mustapekka	apekka
 NOUN_51mustapippuri	NOUN	NOUN	51	None	False	weaken	back	None	None	False	False	mustapippuri	apippuri
@@ -243,12 +243,12 @@ NOUN_51nuorimies	NOUN	NOUN	51	None	False	weaken	back	None	None	False	False	nuori
 NOUN_51nuoripari	NOUN	NOUN	51	None	False	weaken	back	None	None	False	False	nuoripari	ipari
 NOUN_51omakuva	NOUN	NOUN	51	None	False	weaken	back	None	None	False	False	omakuva	akuva
 NOUN_51omatunto	NOUN	NOUN	51	None	False	weaken	back	None	None	False	False	omatunto	atunto
-NOUN_51pahahenki	NOUN	NOUN	51	None	False	weaken	back	None	None	False	False	pahahenki	ahenki
+NOUN_51pahahenki	NOUN	NOUN	51	None	False	weaken	back	None	None	False	False	pahahenki	a{WB}henki
 NOUN_51pahaputki	NOUN	NOUN	51	None	False	weaken	back	None	None	False	False	pahaputki	aputki
 NOUN_51palavakivi	NOUN	NOUN	51	None	False	weaken	back	None	None	False	False	palavakivi	akivi
 NOUN_51palavapensas	NOUN	NOUN	51	None	False	weaken	back	None	None	False	False	palavapensas	apensas
 NOUN_51palavarakkaus	NOUN	NOUN	51	None	False	weaken	back	None	None	False	False	palavarakkaus	arakkaus
-NOUN_51pitkähousu	NOUN	NOUN	51	None	False	weaken	back	None	None	False	False	pitkähousu	ähousu
+NOUN_51pitkähousu	NOUN	NOUN	51	None	False	weaken	back	None	None	False	False	pitkähousu	ä{WB}housu
 NOUN_51pitkäkirkko	NOUN	NOUN	51	None	False	weaken	back	None	None	False	False	pitkäkirkko	äkirkko
 NOUN_51pitkäperjantai	NOUN	NOUN	51	None	False	weaken	back	None	None	False	False	pitkäperjantai	äperjantai
 NOUN_51pitkäpiimä	NOUN	NOUN	51	None	False	weaken	front	None	None	False	False	pitkäpiimä	äpiimä
@@ -271,11 +271,11 @@ NOUN_51syvämeri	NOUN	NOUN	51	None	False	weaken	front	None	None	False	False	syv�
 NOUN_51särkynytsydän	NOUN	NOUN	51	None	False	weaken	front	None	None	False	False	särkynytsydän	ytsydän
 NOUN_51tyhjäpaino	NOUN	NOUN	51	None	False	weaken	back	None	None	False	False	tyhjäpaino	äpaino
 NOUN_51täysikuu	NOUN	NOUN	51	None	False	weaken	back	None	None	False	False	täysikuu	si{WB}kuu
-NOUN_51uusikuu	NOUN	NOUN	51	None	False	weaken	back	None	None	False	False	uusikuu	sikuu
+NOUN_51uusikuu	NOUN	NOUN	51	None	False	weaken	back	None	None	False	False	uusikuu	si{WB}kuu
 NOUN_51uusivuosi	NOUN	NOUN	51	None	False	weaken	back	None	None	False	False	uusivuosi	sivuosi
 NOUN_51vanhaemäntä	NOUN	NOUN	51	None	False	weaken	front	None	None	False	False	vanhaemäntä	aemäntä
 NOUN_51vanhaisäntä	NOUN	NOUN	51	None	False	weaken	front	None	None	False	False	vanhaisäntä	a{WB}isäntä
-NOUN_51vanhakaupunki	NOUN	NOUN	51	None	False	weaken	back	None	None	False	False	vanhakaupunki	akaupunki
+NOUN_51vanhakaupunki	NOUN	NOUN	51	None	False	weaken	back	None	None	False	False	vanhakaupunki	a{WB}kaupunki
 NOUN_51vanhapiika	NOUN	NOUN	51	None	False	weaken	back	None	None	False	False	vanhapiika	a{WB}piika
 NOUN_51vanhapoika	NOUN	NOUN	51	None	False	weaken	back	None	None	False	False	vanhapoika	apoika
 NOUN_51vierasmies	NOUN	NOUN	51	None	False	weaken	back	None	None	False	False	vierasmies	smies
@@ -835,7 +835,7 @@ NUM_51kahdeksanduodekiljardia	NUM	NUMERAL	51	None	False	weaken	back	None	None	Fa
 NUM_51kahdeksanduodekiljoonaa	NUM	NUMERAL	51	None	False	weaken	back	None	None	False	False	kahdeksanduodekiljoonaa	an{WB}duodekiljoonaa
 NUM_51kahdeksankahdeksatta	NUM	NUMERAL	51	None	False	weaken	back	None	None	False	False	kahdeksankahdeksatta	ankahdeksatta
 NUM_51kahdeksankiljardia	NUM	NUMERAL	51	None	False	weaken	back	None	None	False	False	kahdeksankiljardia	ankiljardia
-NUM_51kahdeksankiljoonaa	NUM	NUMERAL	51	None	False	weaken	back	None	None	False	False	kahdeksankiljoonaa	ankiljoonaa
+NUM_51kahdeksankiljoonaa	NUM	NUMERAL	51	None	False	weaken	back	None	None	False	False	kahdeksankiljoonaa	an{WB}kiljoonaa
 NUM_51kahdeksankolmatta	NUM	NUMERAL	51	None	False	weaken	back	None	None	False	False	kahdeksankolmatta	ankolmatta
 NUM_51kahdeksankuudetta	NUM	NUMERAL	51	None	False	weaken	back	None	None	False	False	kahdeksankuudetta	ankuudetta
 NUM_51kahdeksankvadriljardia	NUM	NUMERAL	51	None	False	weaken	back	None	None	False	False	kahdeksankvadriljardia	ankvadriljardia
@@ -855,7 +855,7 @@ NUM_51kahdeksanpiljoonaa	NUM	NUMERAL	51	None	False	weaken	back	None	None	False	F
 NUM_51kahdeksansataa	NUM	NUMERAL	51	None	False	weaken	back	None	None	False	False	kahdeksansataa	an{WB}sataa
 NUM_51kahdeksanseitsemättä	NUM	NUMERAL	51	None	False	weaken	front	None	None	False	False	kahdeksanseitsemättä	anseitsemättä
 NUM_51kahdeksansentiljardia	NUM	NUMERAL	51	None	False	weaken	back	None	None	False	False	kahdeksansentiljardia	ansentiljardia
-NUM_51kahdeksansentiljoonaa	NUM	NUMERAL	51	None	False	weaken	back	None	None	False	False	kahdeksansentiljoonaa	ansentiljoonaa
+NUM_51kahdeksansentiljoonaa	NUM	NUMERAL	51	None	False	weaken	back	None	None	False	False	kahdeksansentiljoonaa	an{WB}sentiljoonaa
 NUM_51kahdeksanseptiljardia	NUM	NUMERAL	51	None	False	weaken	back	None	None	False	False	kahdeksanseptiljardia	anseptiljardia
 NUM_51kahdeksanseptiljoonaa	NUM	NUMERAL	51	None	False	weaken	back	None	None	False	False	kahdeksanseptiljoonaa	anseptiljoonaa
 NUM_51kahdeksantoista	NUM	NUMERAL	51	None	False	weaken	back	None	None	False	False	kahdeksantoista	antoista
@@ -888,7 +888,7 @@ NUM_51kahdeksaskvintiljoonas	NUM	NUMERAL	51	None	False	weaken	back	None	None	Fal
 NUM_51kahdeksaskymmenes	NUM	NUMERAL	51	None	False	weaken	front	None	None	False	False	kahdeksaskymmenes	askymmenes
 NUM_51kahdeksasmiljardis	NUM	NUMERAL	51	None	False	weaken	back	None	None	False	False	kahdeksasmiljardis	as{WB}miljardis
 NUM_51kahdeksasmiljoonas	NUM	NUMERAL	51	None	False	weaken	back	None	None	False	False	kahdeksasmiljoonas	as{WB}miljoonas
-NUM_51kahdeksasneljättä	NUM	NUMERAL	51	None	False	weaken	front	None	None	False	False	kahdeksasneljättä	asneljättä
+NUM_51kahdeksasneljättä	NUM	NUMERAL	51	None	False	weaken	front	None	None	False	False	kahdeksasneljättä	as{WB}neljättä
 NUM_51kahdeksasnoniljardis	NUM	NUMERAL	51	None	False	weaken	back	None	None	False	False	kahdeksasnoniljardis	asnoniljardis
 NUM_51kahdeksasnoniljoonas	NUM	NUMERAL	51	None	False	weaken	back	None	None	False	False	kahdeksasnoniljoonas	asnoniljoonas
 NUM_51kahdeksasoktiljardis	NUM	NUMERAL	51	None	False	weaken	back	None	None	False	False	kahdeksasoktiljardis	asoktiljardis
@@ -896,7 +896,7 @@ NUM_51kahdeksasoktiljoonas	NUM	NUMERAL	51	None	False	weaken	back	None	None	False
 NUM_51kahdeksaspiljardis	NUM	NUMERAL	51	None	False	weaken	back	None	None	False	False	kahdeksaspiljardis	aspiljardis
 NUM_51kahdeksaspiljoonas	NUM	NUMERAL	51	None	False	weaken	back	None	None	False	False	kahdeksaspiljoonas	aspiljoonas
 NUM_51kahdeksassadas	NUM	NUMERAL	51	None	False	weaken	back	None	None	False	False	kahdeksassadas	assadas
-NUM_51kahdeksasseitsemättä	NUM	NUMERAL	51	None	False	weaken	front	None	None	False	False	kahdeksasseitsemättä	asseitsemättä
+NUM_51kahdeksasseitsemättä	NUM	NUMERAL	51	None	False	weaken	front	None	None	False	False	kahdeksasseitsemättä	as{WB}seitsemättä
 NUM_51kahdeksassentiljardis	NUM	NUMERAL	51	None	False	weaken	back	None	None	False	False	kahdeksassentiljardis	assentiljardis
 NUM_51kahdeksassentiljoonas	NUM	NUMERAL	51	None	False	weaken	back	None	None	False	False	kahdeksassentiljoonas	as{WB}sentiljoonas
 NUM_51kahdeksasseptiljardis	NUM	NUMERAL	51	None	False	weaken	back	None	None	False	False	kahdeksasseptiljardis	asseptiljardis
@@ -923,7 +923,7 @@ NUM_51kahdeskahdeksatta	NUM	NUMERAL	51	None	False	weaken	back	None	None	False	Fa
 NUM_51kahdeskiljardis	NUM	NUMERAL	51	None	False	weaken	back	None	None	False	False	kahdeskiljardis	skiljardis
 NUM_51kahdeskiljoonas	NUM	NUMERAL	51	None	False	weaken	back	None	None	False	False	kahdeskiljoonas	skiljoonas
 NUM_51kahdeskolmatta	NUM	NUMERAL	51	None	False	weaken	back	None	None	False	False	kahdeskolmatta	skolmatta
-NUM_51kahdeskuudetta	NUM	NUMERAL	51	None	False	weaken	back	None	None	False	False	kahdeskuudetta	skuudetta
+NUM_51kahdeskuudetta	NUM	NUMERAL	51	None	False	weaken	back	None	None	False	False	kahdeskuudetta	s{WB}kuudetta
 NUM_51kahdeskvadriljardis	NUM	NUMERAL	51	None	False	weaken	back	None	None	False	False	kahdeskvadriljardis	skvadriljardis
 NUM_51kahdeskvadriljoonas	NUM	NUMERAL	51	None	False	weaken	back	None	None	False	False	kahdeskvadriljoonas	skvadriljoonas
 NUM_51kahdeskvintiljardis	NUM	NUMERAL	51	None	False	weaken	back	None	None	False	False	kahdeskvintiljardis	skvintiljardis
@@ -1014,7 +1014,7 @@ NUM_51kolmaskvadriljardis	NUM	NUMERAL	51	None	False	weaken	back	None	None	False	
 NUM_51kolmaskvadriljoonas	NUM	NUMERAL	51	None	False	weaken	back	None	None	False	False	kolmaskvadriljoonas	skvadriljoonas
 NUM_51kolmaskvintiljardis	NUM	NUMERAL	51	None	False	weaken	back	None	None	False	False	kolmaskvintiljardis	skvintiljardis
 NUM_51kolmaskvintiljoonas	NUM	NUMERAL	51	None	False	weaken	back	None	None	False	False	kolmaskvintiljoonas	skvintiljoonas
-NUM_51kolmaskymmenes	NUM	NUMERAL	51	None	False	weaken	front	None	None	False	False	kolmaskymmenes	skymmenes
+NUM_51kolmaskymmenes	NUM	NUMERAL	51	None	False	weaken	front	None	None	False	False	kolmaskymmenes	s{WB}kymmenes
 NUM_51kolmasmiljardis	NUM	NUMERAL	51	None	False	weaken	back	None	None	False	False	kolmasmiljardis	s{WB}miljardis
 NUM_51kolmasmiljoonas	NUM	NUMERAL	51	None	False	weaken	back	None	None	False	False	kolmasmiljoonas	smiljoonas
 NUM_51kolmasneljättä	NUM	NUMERAL	51	None	False	weaken	front	None	None	False	False	kolmasneljättä	sneljättä
@@ -1024,7 +1024,7 @@ NUM_51kolmasoktiljardis	NUM	NUMERAL	51	None	False	weaken	back	None	None	False	Fa
 NUM_51kolmasoktiljoonas	NUM	NUMERAL	51	None	False	weaken	back	None	None	False	False	kolmasoktiljoonas	soktiljoonas
 NUM_51kolmaspiljardis	NUM	NUMERAL	51	None	False	weaken	back	None	None	False	False	kolmaspiljardis	spiljardis
 NUM_51kolmaspiljoonas	NUM	NUMERAL	51	None	False	weaken	back	None	None	False	False	kolmaspiljoonas	spiljoonas
-NUM_51kolmassadas	NUM	NUMERAL	51	None	False	weaken	back	None	None	False	False	kolmassadas	ssadas
+NUM_51kolmassadas	NUM	NUMERAL	51	None	False	weaken	back	None	None	False	False	kolmassadas	s{WB}sadas
 NUM_51kolmasseitsemättä	NUM	NUMERAL	51	None	False	weaken	front	None	None	False	False	kolmasseitsemättä	sseitsemättä
 NUM_51kolmassentiljardis	NUM	NUMERAL	51	None	False	weaken	back	None	None	False	False	kolmassentiljardis	ssentiljardis
 NUM_51kolmassentiljoonas	NUM	NUMERAL	51	None	False	weaken	back	None	None	False	False	kolmassentiljoonas	s{WB}sentiljoonas
@@ -1129,7 +1129,7 @@ NUM_51kuudesundekiljoonas	NUM	NUMERAL	51	None	False	weaken	back	None	None	False	
 NUM_51kuudesviidettä	NUM	NUMERAL	51	None	False	weaken	front	None	None	False	False	kuudesviidettä	s{WB}viidettä
 NUM_51kuudesyhdeksättä	NUM	NUMERAL	51	None	False	weaken	front	None	None	False	False	kuudesyhdeksättä	s{WB}yhdeksättä
 NUM_51kuusibiljardia	NUM	NUMERAL	51	None	False	weaken	back	None	None	False	False	kuusibiljardia	si{WB}biljardia
-NUM_51kuusibiljoonaa	NUM	NUMERAL	51	None	False	weaken	back	None	None	False	False	kuusibiljoonaa	sibiljoonaa
+NUM_51kuusibiljoonaa	NUM	NUMERAL	51	None	False	weaken	back	None	None	False	False	kuusibiljoonaa	si{WB}biljoonaa
 NUM_51kuusidekiljardia	NUM	NUMERAL	51	None	False	weaken	back	None	None	False	False	kuusidekiljardia	sidekiljardia
 NUM_51kuusidekiljoonaa	NUM	NUMERAL	51	None	False	weaken	back	None	None	False	False	kuusidekiljoonaa	si{WB}dekiljoonaa
 NUM_51kuusiduodekiljardia	NUM	NUMERAL	51	None	False	weaken	back	None	None	False	False	kuusiduodekiljardia	siduodekiljardia
@@ -1189,7 +1189,7 @@ NUM_51neljäkvintiljoonaa	NUM	NUMERAL	51	None	False	weaken	back	None	None	False	
 NUM_51neljäkymmentä	NUM	NUMERAL	51	None	False	weaken	front	None	None	False	False	neljäkymmentä	äkymmentä
 NUM_51neljämiljardia	NUM	NUMERAL	51	None	False	weaken	back	None	None	False	False	neljämiljardia	ämiljardia
 NUM_51neljämiljoonaa	NUM	NUMERAL	51	None	False	weaken	back	None	None	False	False	neljämiljoonaa	ämiljoonaa
-NUM_51neljäneljättä	NUM	NUMERAL	51	None	False	weaken	front	None	None	False	False	neljäneljättä	äneljättä
+NUM_51neljäneljättä	NUM	NUMERAL	51	None	False	weaken	front	None	None	False	False	neljäneljättä	ä{WB}neljättä
 NUM_51neljänoniljardia	NUM	NUMERAL	51	None	False	weaken	back	None	None	False	False	neljänoniljardia	änoniljardia
 NUM_51neljänoniljoonaa	NUM	NUMERAL	51	None	False	weaken	back	None	None	False	False	neljänoniljoonaa	änoniljoonaa
 NUM_51neljäoktiljardia	NUM	NUMERAL	51	None	False	weaken	back	None	None	False	False	neljäoktiljardia	äoktiljardia
@@ -1198,7 +1198,7 @@ NUM_51neljäpiljardia	NUM	NUMERAL	51	None	False	weaken	back	None	None	False	Fals
 NUM_51neljäpiljoonaa	NUM	NUMERAL	51	None	False	weaken	back	None	None	False	False	neljäpiljoonaa	äpiljoonaa
 NUM_51neljäsataa	NUM	NUMERAL	51	None	False	weaken	back	None	None	False	False	neljäsataa	äsataa
 NUM_51neljäsbiljardis	NUM	NUMERAL	51	None	False	weaken	back	None	None	False	False	neljäsbiljardis	sbiljardis
-NUM_51neljäsbiljoonas	NUM	NUMERAL	51	None	False	weaken	back	None	None	False	False	neljäsbiljoonas	sbiljoonas
+NUM_51neljäsbiljoonas	NUM	NUMERAL	51	None	False	weaken	back	None	None	False	False	neljäsbiljoonas	s{WB}biljoonas
 NUM_51neljäsdekiljardis	NUM	NUMERAL	51	None	False	weaken	back	None	None	False	False	neljäsdekiljardis	sdekiljardis
 NUM_51neljäsdekiljoonas	NUM	NUMERAL	51	None	False	weaken	back	None	None	False	False	neljäsdekiljoonas	sdekiljoonas
 NUM_51neljäsduodekiljardis	NUM	NUMERAL	51	None	False	weaken	back	None	None	False	False	neljäsduodekiljardis	sduodekiljardis
@@ -1264,7 +1264,7 @@ NUM_51seitsemändekiljardia	NUM	NUMERAL	51	None	False	weaken	back	None	None	Fals
 NUM_51seitsemändekiljoonaa	NUM	NUMERAL	51	None	False	weaken	back	None	None	False	False	seitsemändekiljoonaa	ändekiljoonaa
 NUM_51seitsemänduodekiljardia	NUM	NUMERAL	51	None	False	weaken	back	None	None	False	False	seitsemänduodekiljardia	änduodekiljardia
 NUM_51seitsemänduodekiljoonaa	NUM	NUMERAL	51	None	False	weaken	back	None	None	False	False	seitsemänduodekiljoonaa	än{WB}duodekiljoonaa
-NUM_51seitsemänkahdeksatta	NUM	NUMERAL	51	None	False	weaken	back	None	None	False	False	seitsemänkahdeksatta	änkahdeksatta
+NUM_51seitsemänkahdeksatta	NUM	NUMERAL	51	None	False	weaken	back	None	None	False	False	seitsemänkahdeksatta	än{WB}kahdeksatta
 NUM_51seitsemänkiljardia	NUM	NUMERAL	51	None	False	weaken	back	None	None	False	False	seitsemänkiljardia	änkiljardia
 NUM_51seitsemänkiljoonaa	NUM	NUMERAL	51	None	False	weaken	back	None	None	False	False	seitsemänkiljoonaa	änkiljoonaa
 NUM_51seitsemänkolmatta	NUM	NUMERAL	51	None	False	weaken	back	None	None	False	False	seitsemänkolmatta	änkolmatta
@@ -1317,8 +1317,8 @@ NUM_51seitsemäskvadriljoonas	NUM	NUMERAL	51	None	False	weaken	back	None	None	Fa
 NUM_51seitsemäskvintiljardis	NUM	NUMERAL	51	None	False	weaken	back	None	None	False	False	seitsemäskvintiljardis	skvintiljardis
 NUM_51seitsemäskvintiljoonas	NUM	NUMERAL	51	None	False	weaken	back	None	None	False	False	seitsemäskvintiljoonas	skvintiljoonas
 NUM_51seitsemäskymmenes	NUM	NUMERAL	51	None	False	weaken	front	None	None	False	False	seitsemäskymmenes	skymmenes
-NUM_51seitsemäsmiljardis	NUM	NUMERAL	51	None	False	weaken	back	None	None	False	False	seitsemäsmiljardis	smiljardis
-NUM_51seitsemäsmiljoonas	NUM	NUMERAL	51	None	False	weaken	back	None	None	False	False	seitsemäsmiljoonas	smiljoonas
+NUM_51seitsemäsmiljardis	NUM	NUMERAL	51	None	False	weaken	back	None	None	False	False	seitsemäsmiljardis	s{WB}miljardis
+NUM_51seitsemäsmiljoonas	NUM	NUMERAL	51	None	False	weaken	back	None	None	False	False	seitsemäsmiljoonas	s{WB}miljoonas
 NUM_51seitsemäsneljättä	NUM	NUMERAL	51	None	False	weaken	front	None	None	False	False	seitsemäsneljättä	s{WB}neljättä
 NUM_51seitsemäsnoniljardis	NUM	NUMERAL	51	None	False	weaken	back	None	None	False	False	seitsemäsnoniljardis	snoniljardis
 NUM_51seitsemäsnoniljoonas	NUM	NUMERAL	51	None	False	weaken	back	None	None	False	False	seitsemäsnoniljoonas	snoniljoonas
@@ -1369,7 +1369,7 @@ NUM_51viidesoktiljardis	NUM	NUMERAL	51	None	False	weaken	back	None	None	False	Fa
 NUM_51viidesoktiljoonas	NUM	NUMERAL	51	None	False	weaken	back	None	None	False	False	viidesoktiljoonas	soktiljoonas
 NUM_51viidespiljardis	NUM	NUMERAL	51	None	False	weaken	back	None	None	False	False	viidespiljardis	spiljardis
 NUM_51viidespiljoonas	NUM	NUMERAL	51	None	False	weaken	back	None	None	False	False	viidespiljoonas	spiljoonas
-NUM_51viidessadas	NUM	NUMERAL	51	None	False	weaken	back	None	None	False	False	viidessadas	ssadas
+NUM_51viidessadas	NUM	NUMERAL	51	None	False	weaken	back	None	None	False	False	viidessadas	s{WB}sadas
 NUM_51viidesseitsemättä	NUM	NUMERAL	51	None	False	weaken	front	None	None	False	False	viidesseitsemättä	sseitsemättä
 NUM_51viidessentiljardis	NUM	NUMERAL	51	None	False	weaken	back	None	None	False	False	viidessentiljardis	ssentiljardis
 NUM_51viidessentiljoonas	NUM	NUMERAL	51	None	False	weaken	back	None	None	False	False	viidessentiljoonas	ssentiljoonas
@@ -1386,16 +1386,16 @@ NUM_51viidestuhannes	NUM	NUMERAL	51	None	False	weaken	back	None	None	False	False
 NUM_51viidesundekiljardis	NUM	NUMERAL	51	None	False	weaken	back	None	None	False	False	viidesundekiljardis	sundekiljardis
 NUM_51viidesundekiljoonas	NUM	NUMERAL	51	None	False	weaken	back	None	None	False	False	viidesundekiljoonas	sundekiljoonas
 NUM_51viidesviidettä	NUM	NUMERAL	51	None	False	weaken	front	None	None	False	False	viidesviidettä	sviidettä
-NUM_51viidesyhdeksättä	NUM	NUMERAL	51	None	False	weaken	front	None	None	False	False	viidesyhdeksättä	syhdeksättä
+NUM_51viidesyhdeksättä	NUM	NUMERAL	51	None	False	weaken	front	None	None	False	False	viidesyhdeksättä	s{WB}yhdeksättä
 NUM_51viisibiljardia	NUM	NUMERAL	51	None	False	weaken	back	None	None	False	False	viisibiljardia	sibiljardia
 NUM_51viisibiljoonaa	NUM	NUMERAL	51	None	False	weaken	back	None	None	False	False	viisibiljoonaa	sibiljoonaa
 NUM_51viisidekiljardia	NUM	NUMERAL	51	None	False	weaken	back	None	None	False	False	viisidekiljardia	sidekiljardia
 NUM_51viisidekiljoonaa	NUM	NUMERAL	51	None	False	weaken	back	None	None	False	False	viisidekiljoonaa	sidekiljoonaa
 NUM_51viisiduodekiljardia	NUM	NUMERAL	51	None	False	weaken	back	None	None	False	False	viisiduodekiljardia	siduodekiljardia
-NUM_51viisiduodekiljoonaa	NUM	NUMERAL	51	None	False	weaken	back	None	None	False	False	viisiduodekiljoonaa	siduodekiljoonaa
+NUM_51viisiduodekiljoonaa	NUM	NUMERAL	51	None	False	weaken	back	None	None	False	False	viisiduodekiljoonaa	si{WB}duodekiljoonaa
 NUM_51viisikahdeksatta	NUM	NUMERAL	51	None	False	weaken	back	None	None	False	False	viisikahdeksatta	sikahdeksatta
 NUM_51viisikiljardia	NUM	NUMERAL	51	None	False	weaken	back	None	None	False	False	viisikiljardia	sikiljardia
-NUM_51viisikiljoonaa	NUM	NUMERAL	51	None	False	weaken	back	None	None	False	False	viisikiljoonaa	sikiljoonaa
+NUM_51viisikiljoonaa	NUM	NUMERAL	51	None	False	weaken	back	None	None	False	False	viisikiljoonaa	si{WB}kiljoonaa
 NUM_51viisikolmatta	NUM	NUMERAL	51	None	False	weaken	back	None	None	False	False	viisikolmatta	sikolmatta
 NUM_51viisikuudetta	NUM	NUMERAL	51	None	False	weaken	back	None	None	False	False	viisikuudetta	sikuudetta
 NUM_51viisikvadriljardia	NUM	NUMERAL	51	None	False	weaken	back	None	None	False	False	viisikvadriljardia	sikvadriljardia
@@ -1412,7 +1412,7 @@ NUM_51viisioktiljardia	NUM	NUMERAL	51	None	False	weaken	back	None	None	False	Fal
 NUM_51viisioktiljoonaa	NUM	NUMERAL	51	None	False	weaken	back	None	None	False	False	viisioktiljoonaa	sioktiljoonaa
 NUM_51viisipiljardia	NUM	NUMERAL	51	None	False	weaken	back	None	None	False	False	viisipiljardia	sipiljardia
 NUM_51viisipiljoonaa	NUM	NUMERAL	51	None	False	weaken	back	None	None	False	False	viisipiljoonaa	sipiljoonaa
-NUM_51viisisataa	NUM	NUMERAL	51	None	False	weaken	back	None	None	False	False	viisisataa	sisataa
+NUM_51viisisataa	NUM	NUMERAL	51	None	False	weaken	back	None	None	False	False	viisisataa	si{WB}sataa
 NUM_51viisiseitsemättä	NUM	NUMERAL	51	None	False	weaken	front	None	None	False	False	viisiseitsemättä	siseitsemättä
 NUM_51viisisentiljardia	NUM	NUMERAL	51	None	False	weaken	back	None	None	False	False	viisisentiljardia	sisentiljardia
 NUM_51viisisentiljoonaa	NUM	NUMERAL	51	None	False	weaken	back	None	None	False	False	viisisentiljoonaa	sisentiljoonaa
@@ -1438,7 +1438,7 @@ NUM_51yhdeksänduodekiljardia	NUM	NUMERAL	51	None	False	weaken	back	None	None	Fa
 NUM_51yhdeksänduodekiljoonaa	NUM	NUMERAL	51	None	False	weaken	back	None	None	False	False	yhdeksänduodekiljoonaa	änduodekiljoonaa
 NUM_51yhdeksänkahdeksatta	NUM	NUMERAL	51	None	False	weaken	back	None	None	False	False	yhdeksänkahdeksatta	än{WB}kahdeksatta
 NUM_51yhdeksänkiljardia	NUM	NUMERAL	51	None	False	weaken	back	None	None	False	False	yhdeksänkiljardia	änkiljardia
-NUM_51yhdeksänkiljoonaa	NUM	NUMERAL	51	None	False	weaken	back	None	None	False	False	yhdeksänkiljoonaa	änkiljoonaa
+NUM_51yhdeksänkiljoonaa	NUM	NUMERAL	51	None	False	weaken	back	None	None	False	False	yhdeksänkiljoonaa	än{WB}kiljoonaa
 NUM_51yhdeksänkolmatta	NUM	NUMERAL	51	None	False	weaken	back	None	None	False	False	yhdeksänkolmatta	änkolmatta
 NUM_51yhdeksänkuudetta	NUM	NUMERAL	51	None	False	weaken	back	None	None	False	False	yhdeksänkuudetta	än{WB}kuudetta
 NUM_51yhdeksänkvadriljardia	NUM	NUMERAL	51	None	False	weaken	back	None	None	False	False	yhdeksänkvadriljardia	änkvadriljardia
@@ -1470,7 +1470,7 @@ NUM_51yhdeksäntsiljardia	NUM	NUMERAL	51	None	False	weaken	back	None	None	False	
 NUM_51yhdeksäntsiljoonaa	NUM	NUMERAL	51	None	False	weaken	back	None	None	False	False	yhdeksäntsiljoonaa	äntsiljoonaa
 NUM_51yhdeksäntuhatta	NUM	NUMERAL	51	None	False	weaken	back	None	None	False	False	yhdeksäntuhatta	än{WB}tuhatta
 NUM_51yhdeksänundekiljardia	NUM	NUMERAL	51	None	False	weaken	back	None	None	False	False	yhdeksänundekiljardia	änundekiljardia
-NUM_51yhdeksänundekiljoonaa	NUM	NUMERAL	51	None	False	weaken	back	None	None	False	False	yhdeksänundekiljoonaa	änundekiljoonaa
+NUM_51yhdeksänundekiljoonaa	NUM	NUMERAL	51	None	False	weaken	back	None	None	False	False	yhdeksänundekiljoonaa	än{WB}undekiljoonaa
 NUM_51yhdeksänviidettä	NUM	NUMERAL	51	None	False	weaken	front	None	None	False	False	yhdeksänviidettä	än{WB}viidettä
 NUM_51yhdeksänyhdeksättä	NUM	NUMERAL	51	None	False	weaken	front	None	None	False	False	yhdeksänyhdeksättä	änyhdeksättä
 NUM_51yhdeksäsbiljardis	NUM	NUMERAL	51	None	False	weaken	back	None	None	False	False	yhdeksäsbiljardis	sbiljardis
@@ -1483,7 +1483,7 @@ NUM_51yhdeksäskahdeksatta	NUM	NUMERAL	51	None	False	weaken	back	None	None	False
 NUM_51yhdeksäskiljardis	NUM	NUMERAL	51	None	False	weaken	back	None	None	False	False	yhdeksäskiljardis	skiljardis
 NUM_51yhdeksäskiljoonas	NUM	NUMERAL	51	None	False	weaken	back	None	None	False	False	yhdeksäskiljoonas	skiljoonas
 NUM_51yhdeksäskolmatta	NUM	NUMERAL	51	None	False	weaken	back	None	None	False	False	yhdeksäskolmatta	skolmatta
-NUM_51yhdeksäskuudetta	NUM	NUMERAL	51	None	False	weaken	back	None	None	False	False	yhdeksäskuudetta	skuudetta
+NUM_51yhdeksäskuudetta	NUM	NUMERAL	51	None	False	weaken	back	None	None	False	False	yhdeksäskuudetta	s{WB}kuudetta
 NUM_51yhdeksäskvadriljardis	NUM	NUMERAL	51	None	False	weaken	back	None	None	False	False	yhdeksäskvadriljardis	skvadriljardis
 NUM_51yhdeksäskvadriljoonas	NUM	NUMERAL	51	None	False	weaken	back	None	None	False	False	yhdeksäskvadriljoonas	skvadriljoonas
 NUM_51yhdeksäskvintiljardis	NUM	NUMERAL	51	None	False	weaken	back	None	None	False	False	yhdeksäskvintiljardis	skvintiljardis
@@ -1511,7 +1511,7 @@ NUM_51yhdeksästriljardis	NUM	NUMERAL	51	None	False	weaken	back	None	None	False	
 NUM_51yhdeksästriljoonas	NUM	NUMERAL	51	None	False	weaken	back	None	None	False	False	yhdeksästriljoonas	striljoonas
 NUM_51yhdeksästsiljardis	NUM	NUMERAL	51	None	False	weaken	back	None	None	False	False	yhdeksästsiljardis	stsiljardis
 NUM_51yhdeksästsiljoonas	NUM	NUMERAL	51	None	False	weaken	back	None	None	False	False	yhdeksästsiljoonas	stsiljoonas
-NUM_51yhdeksästuhannes	NUM	NUMERAL	51	None	False	weaken	back	None	None	False	False	yhdeksästuhannes	stuhannes
+NUM_51yhdeksästuhannes	NUM	NUMERAL	51	None	False	weaken	back	None	None	False	False	yhdeksästuhannes	s{WB}tuhannes
 NUM_51yhdeksäsundekiljardis	NUM	NUMERAL	51	None	False	weaken	back	None	None	False	False	yhdeksäsundekiljardis	sundekiljardis
 NUM_51yhdeksäsundekiljoonas	NUM	NUMERAL	51	None	False	weaken	back	None	None	False	False	yhdeksäsundekiljoonas	sundekiljoonas
 NUM_51yhdeksäsviidettä	NUM	NUMERAL	51	None	False	weaken	front	None	None	False	False	yhdeksäsviidettä	sviidettä
@@ -1615,7 +1615,7 @@ PRON_USEA	PRON	PRONOUN	15	None	False	weaken	back	a	None	False	False	usea	a
 PRON_USEIMMAT	PRON	PRONOUN	36	None	False	strengthen	back	None	None	False	False	useimmat	mmat
 PRON_YKSI	PRON	PRONOUN	31	None	False	weaken	front	None	None	False	False	yksi	ksi
 PROPN_51Iso-Britannia	PROPN	NOUN	51	None	False	weaken	back	None	None	False	False	Iso-Britannia	-Britannia
-PROPN_51Musta-Maija	PROPN	NOUN	51	None	False	weaken	back	None	None	False	False	Musta-Maija	a{WB}Maija
+PROPN_51Musta-Maija	PROPN	NOUN	51	None	False	weaken	back	None	None	False	False	Musta-Maija	a-Maija
 PROPN_51Mustameri	PROPN	NOUN	51	None	False	weaken	back	None	None	False	False	Mustameri	ameri
 PROPN_51Punainenmeri	PROPN	NOUN	51	None	False	weaken	back	None	None	False	False	Punainenmeri	nenmeri
 PROPN_51Tyynimeri	PROPN	NOUN	51	None	False	weaken	front	None	None	False	False	Tyynimeri	imeri
