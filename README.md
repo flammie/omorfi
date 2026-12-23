@@ -7,6 +7,7 @@ words and texts.
 * 🇫🇮 high-quality Finnish text analysis and generation
 * 🩸 bleeding edge
 * ⚡ blazing fast
+* 100 % human verified lexical data
 
 [![Build Status](https://travis-ci.org/flammie/omorfi.svg?branch=develop)](https://travis-ci.org/flammie/omorfi)
 ![CI](https://github.com/flammie/omorfi/workflows/CI/badge.svg)
@@ -63,7 +64,7 @@ apertium](https://wiki.apertium.org/wiki/Installation#Installing:_a_summary.)
 *omorfi-python* can be installed with **pipx**:
 
 ```console
-$ pipx install git+https://flammie.github.com/omorfi-python
+$ pipx install git+https://github.com/flammie/omorfi-python
 ```
 
 or **pip**:

@@ -4,6 +4,7 @@
 
 Omorfi is a free and open source project containing various tools and data for
 natural language processing of Finnish based on a knowledge driven paradigm.
+The lexical database is 100 % human curated and verified.
 Some of the potential use cases it may be suitable for are:
 
 * morphosyntactic analysis, e.g. generate [unimorph](//unimorph.github.io) or
