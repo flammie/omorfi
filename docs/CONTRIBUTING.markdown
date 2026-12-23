@@ -23,6 +23,14 @@ is adapted from github's suggested code of conduct.
 Any data or code contributed must be compatible with our licencing policy, i.e.
 GNU compatible free licence.
 
+## Use of AI
+
+We are not strictly against the use of AI tools, but we do believe that main
+value of omorfi is that it is a human-verified lexical database. Sending
+contributions to the lexical database must include human verification of the
+data, so if you want to send in a large amount of changes to lexical data,
+please describe how you have verified the data.
+
 ## Git(hub) usage
 
 In github, you may use the "fork this project" button to contribute, read
