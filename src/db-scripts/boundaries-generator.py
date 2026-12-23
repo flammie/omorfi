@@ -92,18 +92,33 @@ def main():
         hyps = 0
         if not analyses:
             print(f"Warning: No analyses found for lexeme '{lexeme}'.")
+        all_blocked = True
         for i, analysis in enumerate(analyses):
+            blocked = True
             if "BOUNDARY" in analysis[0]:
                 hyps += 1
                 word_ids = re.findall(r"\[WORD_ID=([^\]]+)\]",
                                       analysis[0])
+                blacklisted_word_ids = {"es", "ti", "lainen", "läinen", "mainen",
+                                        "mäinen", "uus-", "to", "impi", "isä",
+                                        "isi", "di-", "mi", "ja", "utu", "lo",
+                                        "nen"}
+                for k, word_id in enumerate(word_ids):
+                    if k > 0 and word_id not in blacklisted_word_ids:
+                        blocked = False
                 boundstring = "|".join(word_ids)
-                print(f"{i} Lemma: {lexeme["lemma"]}, "
-                      f"Analysis: {boundstring}")
+                if not blocked:
+                    print(f"{i} Lemma: {lexeme["lemma"]}, "
+                          f"Analysis: {boundstring}")
+                else:
+                    print(f"{i} Lemma: {lexeme["lemma"]}, "
+                          f"Analysis: {boundstring} (blocked)")
             else:
                 print(f"{i} Lemma: {lexeme["lemma"]}, "
                       "(no boundary found)")
-        if hyps == 0:
+            if not blocked:
+                all_blocked = False
+        if hyps == 0 or all_blocked:
             print("Found no boundary hypotheses and skipping")
             continue
         solution = input("Enter the boundaries for this lexeme "
